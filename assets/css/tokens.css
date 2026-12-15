@@ -1,0 +1,183 @@
+/* ==========================================================================
+   Grupo Hotwork Brasil — E-commerce industrial (protótipo)
+   DESIGN TOKENS
+   Valores medidos no site institucional https://grupohotwork.vercel.app/
+   (estilos computados + folha de estilos pública). Ver docs/design-system.md.
+   ========================================================================== */
+
+/* Fontes locais (mesmas famílias carregadas pelo site institucional) */
+@font-face {
+  font-family: "Manrope";
+  font-style: normal;
+  font-weight: 400 800;
+  font-display: swap;
+  src: url("../fonts/manrope-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "Manrope";
+  font-style: normal;
+  font-weight: 400 800;
+  font-display: swap;
+  src: url("../fonts/manrope-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "DM Mono";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../fonts/dm-mono-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "DM Mono";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../fonts/dm-mono-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+:root {
+  /* ---- Marca ---------------------------------------------------------- */
+  --hw-brand-primary: #bf3131;      /* --brand-primary (certificações no header) */
+  --hw-red: #c73636;                /* botão primário */
+  --hw-red-bright: #e04442;         /* marcador do eyebrow / --group-heat */
+  --hw-red-deep: #8e2026;           /* início do gradiente de contato */
+  --hw-orange: #f05a28;             /* --orange / --group-heat da folha do site */
+  --hw-blue: #3a8cc8;               /* --group-technical (hover, foco técnico) */
+  --hw-blue-light: #b9dcf4;         /* ações em mono sobre fundo escuro */
+  --hw-blue-deep: #1d6f9f;
+  --hw-blue-ink: #21658d;           /* CTA do footer claro */
+
+  /* ---- Superfícies escuras ------------------------------------------- */
+  --hw-bg-deep: #080d11;            /* hero, soluções, manifesto */
+  --hw-bg-header: #0b1014;          /* header após scroll */
+  --hw-surface: #111a20;            /* seções alternadas */
+  --hw-surface-2: #121c22;
+  --hw-surface-raised: #16212a;     /* derivado: painéis sobre --hw-surface */
+
+  /* ---- Texto sobre escuro -------------------------------------------- */
+  --hw-text: #f2f5f4;
+  --hw-text-strong: #f5f8f8;
+  --hw-muted: #b6c2c7;
+  --hw-line: rgb(235 241 241 / 20%);
+  --hw-line-soft: rgb(235 241 241 / 12%);
+  --hw-line-strong: rgb(255 255 255 / 62%);   /* borda do botão "Fale conosco" */
+
+  /* ---- Superfícies claras (footer e painéis de fotografia) ------------ */
+  --hw-paper-2: #f2f4f4;            /* fundo de página do site institucional (body) */
+  --hw-paper: #f5f7f6;              /* painel de imagem dos cards de certificação */
+  --hw-ink: #17252d;
+  --hw-ink-muted: #52646b;
+  --hw-ink-line: rgb(23 37 45 / 16%);
+
+  /* ---- Gradientes observados ----------------------------------------- */
+  --hw-grad-proof: linear-gradient(105deg, #111b21, #102a39 54%, #211417);
+  --hw-grad-contact: linear-gradient(115deg, #8e2026, #c73636 56%, #1d6f9f 154%);
+  --hw-grad-footer: linear-gradient(110deg, #f7f9f8, #eef3f4 64%, #f7f2f2);
+  --hw-grad-card: linear-gradient(145deg, rgb(255 255 255 / 6%), rgb(255 255 255 / 1%));
+  --hw-grad-card-hover: linear-gradient(145deg, rgb(58 140 200 / 18%), rgb(255 255 255 / 3%));
+  --hw-grad-hero-overlay: linear-gradient(90deg, #050a0de8, #07171fa8 44%, #050a0d29), linear-gradient(0deg, rgb(5 10 13 / 80%), transparent 45%);
+  --hw-glow-red: radial-gradient(circle at 9% 78%, rgb(199 54 54 / 18%), transparent 25%);
+  --hw-glow-blue: radial-gradient(circle at 88% 12%, rgb(58 140 200 / 20%), transparent 25%);
+
+  /* ---- Estados ------------------------------------------------------- */
+  --hw-success: #4cc38a;            /* derivado: sem equivalente no site institucional */
+  --hw-error: #ff8f8a;              /* derivado de --hw-red-bright para contraste AA em fundo escuro */
+
+  /* ---- Tipografia ---------------------------------------------------- */
+  /* O site declara "Barlow Condensed" nos títulos mas não carrega a fonte;
+     o navegador usa o fallback (Impact no Windows/macOS, sans-serif nos demais).
+     A pilha é reproduzida de forma idêntica para manter a continuidade visual. */
+  --hw-font-display: "Barlow Condensed", Impact, sans-serif;
+  --hw-font-body: Manrope, Arial, Helvetica, sans-serif;
+  --hw-font-ui: Arial, Helvetica, sans-serif;
+  --hw-font-mono: "DM Mono", Consolas, monospace;
+
+  --hw-fs-mega: clamp(42px, 6.2vw, 92px);  /* derivado: escala editorial do e-commerce */
+  --hw-fs-h1: clamp(34px, 4.4vw, 63px);
+  --hw-fs-h2: clamp(30px, 3.2vw, 46px);
+  --hw-fs-h3: clamp(22px, 2vw, 27px);
+  --hw-fs-lead: 17px;
+  --hw-fs-body: 14px;
+  --hw-fs-small: 13px;
+  --hw-fs-ui: 12px;                 /* navegação e botões */
+  --hw-fs-label: 11px;              /* rótulos mono "01 / O GRUPO" */
+  --hw-fs-eyebrow: 12px;
+  --hw-fs-micro: 9px;               /* rótulos mono de cards */
+  --hw-lh-display: .9;
+  --hw-lh-body: 1.8;
+  --hw-ls-display: -.01em;
+  --hw-ls-label: .06em;
+  --hw-ls-eyebrow: .13em;
+  --hw-ls-micro: .1em;
+
+  /* ---- Layout -------------------------------------------------------- */
+  --hw-container: 1240px;
+  --hw-gutter: 112px;               /* soma das margens laterais */
+  --hw-header-h: 80px;
+  --hw-section-y: 110px;
+  --hw-section-y-sm: 72px;
+  --hw-gap: 18px;                   /* gap do grid de cards de certificação */
+  --hw-card-pad: 25px;
+  --hw-radius: 0px;                 /* a interface institucional usa cantos retos */
+  --hw-radius-pill: 999px;
+  --hw-control-h: 53px;             /* altura mínima dos botões */
+  --hw-control-h-sm: 44px;
+
+  /* ---- Sombra -------------------------------------------------------- */
+  --hw-shadow-card: 0 18px 38px rgb(0 0 0 / 18%);
+  --hw-shadow-header: 0 8px 24px rgb(8 13 17 / 10%);
+  --hw-shadow-drawer: -24px 0 60px rgb(0 0 0 / 45%);
+
+  /* ---- Movimento -----------------------------------------------------
+     Fonte única de durações e curvas (ver docs/design-system.md, seção 8).
+     A curva principal é a do site institucional (--motion-ease). */
+  --hw-ease-out: cubic-bezier(.22, 1, .36, 1);      /* entradas, hover, deslocamentos */
+  --hw-ease-in-out: cubic-bezier(.65, .05, .36, 1);  /* trocas de estado com ida e volta */
+  --hw-ease-in: cubic-bezier(.55, 0, .75, .25);      /* saídas (remoção, fechamento) */
+  --hw-ease-press: cubic-bezier(.3, 0, .2, 1);       /* resposta ao toque/clique */
+
+  --hw-dur-micro: 170ms;    /* ícones, contadores, pressionado */
+  --hw-dur-hover: 220ms;    /* botões, links, cor e contorno */
+  --hw-dur-enter: 360ms;    /* entrada de componentes e cards */
+  --hw-dur-exit: 260ms;     /* saída de componentes (mais curta que a entrada) */
+  --hw-dur-drawer: 420ms;   /* painéis laterais e modais */
+  --hw-dur-image: 700ms;    /* aproximação lenta de fotografias no hover */
+  --hw-dur-page: 320ms;     /* transição entre páginas */
+  --hw-dur-scroll-min: 700; /* rolagem por âncora, em ms (lido pelo JS) */
+  --hw-dur-scroll-max: 900;
+  --hw-stagger: 38ms;       /* intervalo entre cards em entrada sequencial */
+  --hw-lift: -4px;          /* elevação de card no hover */
+
+  /* Aliases mantidos para as regras existentes */
+  --hw-ease: var(--hw-ease-out);
+  --hw-dur-fast: var(--hw-dur-hover);
+  --hw-dur: 260ms;
+  --hw-dur-reveal: .65s;
+  --hw-reveal-distance: 20px;
+
+  /* ---- Camadas ------------------------------------------------------- */
+  --hw-z-header: 100;
+  --hw-z-sticky: 90;
+  --hw-z-float: 150;
+  --hw-z-overlay: 200;
+  --hw-z-drawer: 210;
+  --hw-z-toast: 300;
+  --hw-z-lightbox: 400;
+}
+
+@media (min-width: 1600px) {
+  :root { --hw-container: 1440px; --hw-gutter: 160px; }
+}
+@media (max-width: 1100px) {
+  :root { --hw-gutter: 72px; }
+}
+@media (max-width: 920px) {
+  :root { --hw-header-h: 72px; --hw-section-y: 84px; }
+}
+@media (max-width: 600px) {
+  :root { --hw-gutter: 40px; --hw-section-y: 64px; --hw-section-y-sm: 52px; --hw-control-h: 48px; }
+}

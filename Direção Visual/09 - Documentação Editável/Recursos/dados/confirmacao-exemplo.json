@@ -1,0 +1,3 @@
+{
+  "confirmacao": "{\"protocolo\":\"DEMO-ENLHLY\",\"data\":\"2026-12-02T17:35:22.014Z\",\"pagamento\":\"pix\",\"total\":5826,\"itens\":[{\"id\":\"eletrica-008-contator-tripolar-de-potencia-65a\",\"opcoes\":{},\"qtd\":2,\"obs\":\"\"},{\"id\":\"instrumentacao-controle-001-controlador-de-processos-pid-contemp-c514-c504-ctm45\",\"opcoes\":{},\"qtd\":1,\"obs\":\"\"},{\"id\":\"suprimentos-gerais-020-fio-de-niquel-cromo-liga-nicr-80-20\",\"opcoes\":{},\"qtd\":3,\"obs\":\"\"}]}"
+}

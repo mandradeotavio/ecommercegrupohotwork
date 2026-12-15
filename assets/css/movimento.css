@@ -1,0 +1,164 @@
+/* ==========================================================================
+   MOVIMENTO — estados, microinterações e transições
+   --------------------------------------------------------------------------
+   Carregado por último. Não altera layout, cores nem tipografia: só
+   comportamento. Durações e curvas vêm de tokens.css:
+     --hw-dur-micro 170ms   ícones, contadores, pressionado
+     --hw-dur-hover 220ms   botões, links, cor e contorno
+     --hw-dur-enter 360ms   entrada de componentes e cards
+     --hw-dur-exit  260ms   saída (mais curta que a entrada)
+     --hw-dur-drawer 420ms  painéis e modais
+     --hw-dur-image 700ms   aproximação lenta de fotografias
+   Animações usam apenas transform e opacity (exceto o colapso de altura
+   na remoção de itens, feito por JS com Web Animations).
+   ========================================================================== */
+
+/* Sem saltos laterais quando um painel bloqueia a rolagem */
+html { scrollbar-gutter: stable; }
+
+/* ---- Keyframes ----------------------------------------------------------- */
+@keyframes hw-card-in { from { opacity: 0; transform: translateY(16px); } }
+@keyframes hw-content-in { from { opacity: 0; transform: translateY(12px); } }
+@keyframes hw-item-in { from { opacity: 0; transform: translateX(18px); } }
+@keyframes hw-chip-in { from { opacity: 0; transform: scale(.94); } }
+@keyframes hw-badge-in { from { opacity: 0; transform: translateY(-100%); } }
+@keyframes hw-tick { from { opacity: .25; transform: translateY(5px); } }
+@keyframes hw-pop { 0% { transform: scale(.4); opacity: 0; } 60% { transform: scale(1.16); opacity: 1; } 100% { transform: scale(1); } }
+@keyframes hw-label-in { from { opacity: 0; transform: translateY(4px); } }
+@keyframes hw-bump { 0% { transform: scale(1); } 40% { transform: scale(1.28); } 100% { transform: scale(1); } }
+@keyframes hw-ring-red { from { box-shadow: 0 0 0 0 rgb(199 54 54 / 60%); } to { box-shadow: 0 0 0 12px rgb(199 54 54 / 0%); } }
+@keyframes hw-ring-light { from { box-shadow: 0 0 0 0 rgb(255 255 255 / 45%); } to { box-shadow: 0 0 0 10px rgb(255 255 255 / 0%); } }
+
+/* ---- Botões: normal · hover · pressionado · foco · desabilitado · ocupado */
+.hw-btn {
+  transition: background-color var(--hw-dur-hover) var(--hw-ease-out), color var(--hw-dur-hover) var(--hw-ease-out),
+    border-color var(--hw-dur-hover) var(--hw-ease-out), box-shadow var(--hw-dur-hover) var(--hw-ease-out),
+    transform var(--hw-dur-micro) var(--hw-ease-press), opacity var(--hw-dur-hover) var(--hw-ease-out);
+}
+.hw-btn svg, .hw-link svg, .mk-btn svg, .hw-remove svg, .hw-icon-btn svg { transition: transform var(--hw-dur-hover) var(--hw-ease-out); }
+.hw-btn:hover svg, .hw-link:hover svg { transform: translateX(3px); }
+.hw-btn:hover svg:has(path[d^="M5 19"]), .hw-link:hover svg:has(path[d^="M5 19"]) { transform: translate(2px, -2px); }
+.hw-link--back:hover svg { transform: translateX(-3px); }
+.hw-btn--primary:hover { box-shadow: 0 12px 26px -12px rgb(58 140 200 / 75%); }
+.hw-btn:active, .mk-btn:active, .mk-cart:active, .hw-icon-btn:active, .hw-remove:active, .hw-cart-btn:active { transform: scale(.975); transition-duration: 80ms; }
+.hw-btn:focus-visible, .mk-btn:focus-visible, .mk-cart:focus-visible, .p-card__add:focus-visible { outline: 2px solid var(--hw-text); outline-offset: 3px; }
+.hw-btn[disabled], .hw-btn[aria-disabled="true"] { opacity: .45; box-shadow: none; transform: none; }
+.hw-btn[aria-busy="true"] { cursor: progress; opacity: .82; }
+.hw-btn[aria-busy="true"] svg { animation: hw-label-in .9s var(--hw-ease-in-out) infinite alternate; }
+.hw-icon-btn:hover svg { transform: rotate(90deg); }
+.hw-remove:hover svg { transform: translateY(-1px) rotate(-8deg); }
+.mk-btn, .mk-cart, .hw-cart-btn, .hw-icon-btn, .hw-remove, .f-cat, .view-toggle button, .clear-all {
+  transition: background-color var(--hw-dur-hover) var(--hw-ease-out), color var(--hw-dur-hover) var(--hw-ease-out),
+    border-color var(--hw-dur-hover) var(--hw-ease-out), transform var(--hw-dur-micro) var(--hw-ease-press);
+}
+.mk-btn:hover svg { transform: translateY(-1px); }
+.hw-qty button { transition: background-color var(--hw-dur-micro) var(--hw-ease-out), color var(--hw-dur-micro) var(--hw-ease-out); }
+.hw-qty button:active:not([disabled]) { background: rgb(58 140 200 / 34%); }
+.pd-option label span, .pay label span { transition: background-color var(--hw-dur-hover) var(--hw-ease-out), color var(--hw-dur-hover) var(--hw-ease-out), border-color var(--hw-dur-hover) var(--hw-ease-out), box-shadow var(--hw-dur-hover) var(--hw-ease-out); }
+.pd-option label:active span, .pay label:active span { transform: scale(.98); }
+
+/* ---- Contador e botão do carrinho ---------------------------------------- */
+.hw-cart-count.is-bump, .mk-cart__n.is-bump { animation: hw-bump var(--hw-dur-enter) var(--hw-ease-out); }
+.mk-cart.is-pulsing { animation: hw-ring-red 700ms var(--hw-ease-out); }
+.hw-cart-btn.is-pulsing { animation: hw-ring-light 700ms var(--hw-ease-out); }
+.mk-cart svg { transition: transform var(--hw-dur-hover) var(--hw-ease-out); }
+.mk-cart:hover svg { transform: translateX(-2px); }
+
+/* Valores que mudam (subtotais, totais, contagem de resultados) */
+.is-ticking { animation: hw-tick var(--hw-dur-enter) var(--hw-ease-out); }
+span.is-ticking, b.is-ticking, strong.is-ticking { display: inline-block; }
+
+/* ---- Cards do marketplace ------------------------------------------------ */
+/* Entrada controlada pelo JS (HW.renderizarGrade): sequencial, com atraso --d */
+.p-card { animation: none; transition: transform var(--hw-dur-enter) var(--hw-ease-out), box-shadow var(--hw-dur-enter) var(--hw-ease-out), background-color var(--hw-dur-hover) var(--hw-ease-out); }
+.p-card.is-entering { animation: hw-card-in var(--hw-dur-enter) var(--hw-ease-out) both; animation-delay: var(--d, 0ms); }
+/* Estado de repouso garantido em telas de toque (hover "preso" após o toque) */
+.p-card:hover, .p-card:focus-within { transform: none; box-shadow: none; background-color: var(--hw-surface-raised); }
+.p-card:hover .p-card__media img { transform: none; }
+.p-card:focus-within { box-shadow: 0 0 0 1px rgb(58 140 200 / 45%); }
+@media (hover: hover) and (pointer: fine) {
+  .p-card:hover { transform: translateY(var(--hw-lift)); background-color: #1a2731; box-shadow: 0 22px 40px -14px rgb(0 0 0 / 60%), 0 0 0 1px rgb(58 140 200 / 30%); }
+  .p-card:hover .p-card__media img { transform: scale(1.035); }
+  .p-card:hover .p-card__more { color: #fff; }
+  .p-grid[data-view="lista"] .p-card:hover { transform: translateY(-2px); }
+}
+.p-card__media img { transition: transform var(--hw-dur-image) var(--hw-ease-out); }
+.p-card__more i { transition: transform var(--hw-dur-hover) var(--hw-ease-out); }
+
+/* Botão principal do card */
+.p-card__add {
+  transition: background-color var(--hw-dur-hover) var(--hw-ease-out), color var(--hw-dur-hover) var(--hw-ease-out),
+    box-shadow var(--hw-dur-hover) var(--hw-ease-out), transform var(--hw-dur-micro) var(--hw-ease-press);
+}
+.p-card__add svg { transition: transform var(--hw-dur-hover) var(--hw-ease-out); }
+.p-card__add:hover { box-shadow: 0 10px 22px -12px rgb(58 140 200 / 80%); }
+.p-card__add:hover svg { transform: translateX(-3px); }
+.p-card__add:active { transform: scale(.97); transition-duration: 80ms; }
+.p-card__add.is-added, .p-card__add.is-added:hover { background: var(--hw-success); color: #06281a; box-shadow: none; }
+.p-card__add.is-added svg, .pd-buy .hw-btn--primary.is-added svg { animation: hw-pop var(--hw-dur-enter) var(--hw-ease-out) both; }
+.p-card__add.is-added span { animation: hw-label-in var(--hw-dur-hover) var(--hw-ease-out) both; }
+.pd-buy .hw-btn--primary.is-added { background: var(--hw-success); color: #06281a; box-shadow: none; }
+.p-card__incart.is-new { animation: hw-badge-in var(--hw-dur-enter) var(--hw-ease-out) both; }
+
+/* Etiquetas de filtro e estados vazios */
+.hw-chip.is-new { animation: hw-chip-in var(--hw-dur-enter) var(--hw-ease-out) both; }
+.active-filters:empty { display: flex; padding-top: 0; }
+.hw-empty.is-entering { animation: hw-content-in var(--hw-dur-enter) var(--hw-ease-out) both; }
+
+/* ---- Seção de categorias ------------------------------------------------- */
+/* Altura reservada antes do JS montar o mosaico: evita salto ao chegar por #catalogo */
+.cat-nav__grid:empty { min-height: 530px; }
+.cat-nav__all { min-height: 52px; }
+@media (max-width: 860px) { .cat-nav__grid:empty { min-height: 540px; } }
+.cat-card { transition: background-color var(--hw-dur-enter) var(--hw-ease-out), color var(--hw-dur-enter) var(--hw-ease-out), box-shadow var(--hw-dur-enter) var(--hw-ease-out); }
+.cat-card.hw-reveal { transition: opacity var(--hw-dur-reveal) var(--hw-ease-out), transform var(--hw-dur-reveal) var(--hw-ease-out), background-color var(--hw-dur-enter) var(--hw-ease-out), color var(--hw-dur-enter) var(--hw-ease-out), box-shadow var(--hw-dur-enter) var(--hw-ease-out); transition-delay: var(--reveal-delay, 0ms), var(--reveal-delay, 0ms), 0ms, 0ms, 0ms; }
+/* A contagem invertida da categoria ativa não desloca o texto: o fundo cresce ao redor */
+.cat-card__count { padding: 10px 14px; margin: auto -14px -10px; transition: background-color var(--hw-dur-hover) var(--hw-ease-out), color var(--hw-dur-hover) var(--hw-ease-out); }
+.cat-nav__all button, .cat-nav__all button svg, .cat-nav__all button small { transition: background-color var(--hw-dur-hover) var(--hw-ease-out), color var(--hw-dur-hover) var(--hw-ease-out), border-color var(--hw-dur-hover) var(--hw-ease-out), transform var(--hw-dur-micro) var(--hw-ease-press); }
+.cat-nav__all button:active { transform: scale(.98); }
+
+/* ---- Painéis laterais e overlay ------------------------------------------ */
+/* Abrem com desaceleração longa; fecham mais rápido, com curva simétrica */
+.hw-drawer, .filters { transition: transform 340ms var(--hw-ease-in-out), visibility 0s linear 340ms; }
+.hw-drawer.is-open, .filters.is-open { transition: transform var(--hw-dur-drawer) var(--hw-ease-out), visibility 0s linear 0s; }
+.hw-overlay { transition: opacity 340ms var(--hw-ease-in-out), visibility 0s linear 340ms; }
+.hw-overlay.is-open { transition: opacity var(--hw-dur-drawer) var(--hw-ease-out), visibility 0s linear 0s; }
+/* Itens do mini carrinho entram em sequência, acompanhando o painel */
+.hw-mini-item { animation: hw-item-in var(--hw-dur-enter) var(--hw-ease-out) both; animation-delay: calc(110ms + var(--i, 0) * 45ms); }
+.hw-toast { animation-duration: var(--hw-dur-enter); }
+.hw-toast.is-leaving { animation-duration: var(--hw-dur-exit); }
+
+/* ---- Conteúdo montado por JS nas páginas internas ------------------------ */
+/* Também funciona como transição de entrada onde a View Transition API não existe */
+[data-pagina-produto] > .pd, .pd-tech, .cart__layout, .checkout__layout, .confirm__layout { animation: hw-content-in var(--hw-dur-enter) var(--hw-ease-out) both; }
+.pd-tech { animation-delay: 60ms; }
+.pd-gallery__main img { transition: transform var(--hw-dur-image) var(--hw-ease-out), opacity var(--hw-dur-hover) var(--hw-ease-out); }
+
+/* ---- Transições entre páginas (View Transition API, navegação entre documentos)
+   Suportado em navegadores Chromium recentes. Nos demais, a navegação é a
+   padrão e o conteúdo entra com hw-content-in (regras acima). */
+@view-transition { navigation: auto; }
+.hw-header { view-transition-name: hw-header; }
+::view-transition-group(hw-header), ::view-transition-old(hw-header), ::view-transition-new(hw-header) { animation: none; }
+::view-transition-old(root) { animation: hw-vt-out 200ms cubic-bezier(.55, 0, .75, .25) both; }
+::view-transition-new(root) { animation: hw-vt-in 320ms cubic-bezier(.22, 1, .36, 1) both; }
+@keyframes hw-vt-out { to { opacity: 0; } }
+@keyframes hw-vt-in { from { opacity: 0; transform: translateY(14px); } }
+
+/* ---- Movimento reduzido -------------------------------------------------- */
+/* global.css já reduz todas as animações a .01ms; aqui desligamos também a
+   transição entre páginas e os deslocamentos de hover. */
+@media (prefers-reduced-motion: reduce) {
+  @view-transition { navigation: none; }
+  .p-card:hover, .p-card:hover .p-card__media img, .hw-btn:hover svg, .hw-link:hover svg, .p-card__add:hover svg { transform: none !important; }
+}
+
+/* Overlay e lightbox sem backdrop-filter: o desfoque de tela inteira durante a
+   animação derrubava a taxa de quadros (medido: ~11 fps com blur, ~55 fps sem,
+   no navegador de teste). A opacidade compensa a perda visual. */
+.hw-overlay { -webkit-backdrop-filter: none; backdrop-filter: none; background: rgb(5 10 13 / 78%); }
+.hw-lightbox { -webkit-backdrop-filter: none; backdrop-filter: none; background: rgb(5 10 13 / 96%); }
+
+/* Notificações recolhem enquanto um painel (carrinho/filtros) está aberto */
+.hw-toast-region { transition: opacity var(--hw-dur-hover) var(--hw-ease-out), transform var(--hw-dur-hover) var(--hw-ease-out), visibility 0s linear 0s; }
+body.is-locked .hw-toast-region { opacity: 0; transform: translateY(-8px); visibility: hidden; pointer-events: none; transition: opacity var(--hw-dur-micro) var(--hw-ease-out), transform var(--hw-dur-micro) var(--hw-ease-out), visibility 0s linear var(--hw-dur-micro); }

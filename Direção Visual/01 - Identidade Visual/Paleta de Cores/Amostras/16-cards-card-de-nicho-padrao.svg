@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="420" viewBox="0 0 560 420">
+  <rect width="560" height="420" fill="#ffffff" stroke="#e3e7e8"/>
+  <rect width="560" height="250" fill="#e6e8e8"/>
+  <text x="24" y="232" font-family="DM Mono, monospace" font-size="13" letter-spacing=".8" fill="#0b1014">CARDS</text>
+  <text x="24" y="290" font-family="Manrope, Arial, sans-serif" font-weight="700" font-size="22" fill="#17252d">Card de nicho (padrão)</text>
+  <text x="24" y="320" font-family="DM Mono, monospace" font-size="13" fill="#17252d"><tspan fill="#52646b">HEX</tspan>  #E6E8E8   <tspan fill="#52646b">RGB</tspan>  230, 232, 232</text>
+  <text x="24" y="344" font-family="DM Mono, monospace" font-size="13" fill="#17252d"><tspan fill="#52646b">CSS</tspan>  literal (ecommerce.css)</text>
+  <text x="24" y="374" font-family="Manrope, Arial, sans-serif" font-size="12" fill="#52646b">Fundo de reserva do card de nicho</text>
+</svg>

@@ -1,0 +1,2930 @@
+{
+  "versao": 2,
+  "geradoEm": "2026-12-01",
+  "fonte": "https://hotworkbrasil.com.br/produtos/",
+  "moeda": "BRL",
+  "categorias": [
+    {
+      "slug": "eletrica",
+      "nome": "Elétrica",
+      "descricao": "Componentes para alimentação, distribuição e controle de energia.",
+      "origem": "https://hotworkbrasil.com.br/produtos/eletrica/",
+      "total": 9,
+      "textoOrigem": "Segurança e eficiência na distribuição de energia para grandes cargas resistivas. Nossa linha elétrica é projetada para suportar regimes de trabalho contínuos (24/7) e altas correntes de irrupção.",
+      "imagem": "assets/images/produtos/eletrica/010-disjuntor-caixa-moldada-tripolar-weg-125/01-600.webp",
+      "imagemFundo": "#e0dfe2"
+    },
+    {
+      "slug": "suprimentos-gerais",
+      "nome": "Suprimentos Gerais",
+      "descricao": "Insumos, resistências, ferramentas e componentes para aplicações industriais.",
+      "origem": "https://hotworkbrasil.com.br/produtos/suprimentos-gerais/",
+      "total": 15,
+      "textoOrigem": "(Resistências, Isolação, Peças de Reposição, Montagem e Mecânica) Insumos de alta resistência refratária e ferramentas de montagem indispensáveis para o isolamento e fixação em campo.",
+      "imagem": "assets/images/produtos/suprimentos-gerais/019-micanga-ceramica-longa-para-rabicho/01-600.webp",
+      "imagemFundo": "#f1eff0"
+    },
+    {
+      "slug": "instrumentacao-controle",
+      "nome": "Instrumentação e Controle",
+      "descricao": "Equipamentos para medição, monitoramento e controle de processos térmicos.",
+      "origem": "https://hotworkbrasil.com.br/produtos/instrumentacao-controle/",
+      "total": 6,
+      "textoOrigem": "Garantimos que cada zona de aquecimento siga rigorosamente a curva térmica exigida pelas normas.",
+      "imagem": "assets/images/produtos/instrumentacao-controle/001-controlador-de-processos-pid-contemp-c51/01-600.webp",
+      "imagemFundo": "#e6e5e5"
+    }
+  ],
+  "produtos": [
+    {
+      "id": "eletrica-003-cabo-de-alimentacao-flexivel-4x35mm2",
+      "codigo": "003",
+      "slug": "cabo-de-alimentacao-flexivel-4x35mm2",
+      "nome": "Cabo de Alimentação Flexível 4x35mm²",
+      "tituloOriginal": "Cabo de Alimentação Flexível 4x35mm² - ID: 003",
+      "categoria": {
+        "slug": "eletrica",
+        "nome": "Elétrica"
+      },
+      "tipo": "Cabos",
+      "resumo": "Cabo de potência flexível de alta performance, multipolar (4 condutores).",
+      "descricao": "Cabo de potência flexível de alta performance, multipolar (4 condutores). Seção nominal de 35mm² por via. Isolamento primário em borracha de etileno-propileno (HEPR) que suporta temperaturas de operação contínua de até 90°C (e picos de curto-circuito de 250°C), superior ao PVC convencional. Cobertura externa robusta em PVC na cor preta, altamente resistente a abrasão em chão de fábrica e ambientes agressivos.",
+      "especificacoes": [
+        {
+          "rotulo": "Material do Condutor",
+          "valor": "Cobre eletrolítico nu, têmpera mole"
+        },
+        {
+          "rotulo": "Classe de Encordoamento",
+          "valor": "Classe 5 (Extra Flexível, facilita manuseio)"
+        },
+        {
+          "rotulo": "Isolamento",
+          "valor": "HEPR 90°C (Borracha Elastromérica)"
+        },
+        {
+          "rotulo": "Tensão de Isolamento",
+          "valor": "0,6/1kV"
+        },
+        {
+          "rotulo": "Norma de Referência",
+          "valor": "NBR 7286 / NBR NM 280."
+        }
+      ],
+      "destaques": [
+        {
+          "rotulo": "Material do Condutor",
+          "valor": "Cobre eletrolítico nu, têmpera mole"
+        },
+        {
+          "rotulo": "Isolamento",
+          "valor": "HEPR 90°C (Borracha Elastromérica)"
+        },
+        {
+          "rotulo": "Tensão de Isolamento",
+          "valor": "0,6/1kV"
+        }
+      ],
+      "marcasReferencia": [],
+      "modelosReferencia": [],
+      "opcoes": [],
+      "facetas": {
+        "aplicacao": [
+          "Alimentação e distribuição de energia"
+        ],
+        "corrente": [],
+        "temperatura": [],
+        "material": [
+          "Cobre"
+        ],
+        "sinal": []
+      },
+      "aplicacao": "Conexão principal, segura e flexível, da rede elétrica industrial ao transformador da máquina de tratamento PWHT.",
+      "nomeInternacional": "Flexible Power Cable 4x35mm² HEPR 1kV",
+      "ncm": "8544.49.00",
+      "imagens": [
+        {
+          "src": "assets/images/produtos/eletrica/003-cabo-de-alimentacao-flexivel-4x35mm2/01.webp",
+          "thumb": "assets/images/produtos/eletrica/003-cabo-de-alimentacao-flexivel-4x35mm2/01-600.webp",
+          "largura": 1080,
+          "altura": 1080,
+          "fundo": "#d0d0d0",
+          "alt": "Cabo de Alimentação Flexível 4x35mm² — fotografia oficial",
+          "origem": "https://hotworkbrasil.com.br/wp-content/uploads/2026/05/5.png"
+        }
+      ],
+      "origem": "https://hotworkbrasil.com.br/produtos/eletrica/",
+      "ordem": 1,
+      "comercial": {
+        "modelo": "venda",
+        "preco": 189.9,
+        "moeda": "BRL",
+        "precoIlustrativo": true,
+        "disponibilidade": null,
+        "estoque": null
+      },
+      "notas": [
+        "Fotografia compartilhada no site de origem com: ID 004 (arquivo 5.png)."
+      ]
+    },
+    {
+      "id": "eletrica-004-cabo-de-alimentacao-flexivel-4x50mm2",
+      "codigo": "004",
+      "slug": "cabo-de-alimentacao-flexivel-4x50mm2",
+      "nome": "Cabo de Alimentação Flexível 4x50mm²",
+      "tituloOriginal": "Cabo de Alimentação Flexível 4x50mm² - ID: 004",
+      "categoria": {
+        "slug": "eletrica",
+        "nome": "Elétrica"
+      },
+      "tipo": "Cabos",
+      "resumo": "Cabo de potência para cargas pesadas (Heavy Duty), multipolar (4 condutores) com seção nominal de 50mm² por via.",
+      "descricao": "Cabo de potência para cargas pesadas (Heavy Duty), multipolar (4 condutores) com seção nominal de 50mm² por via. Projetado para máquinas de PWHT de grande porte (alta amperagem). Conta com isolamento térmico em HEPR (90°C) que garante menor queda de tensão e maior segurança contra superaquecimento em regimes de trabalho contínuos (24/7).",
+      "especificacoes": [
+        {
+          "rotulo": "Material do Condutor",
+          "valor": "Cobre eletrolítico nu"
+        },
+        {
+          "rotulo": "Isolamento",
+          "valor": "HEPR 90°C, Capa Externa em PVC"
+        },
+        {
+          "rotulo": "Capacidade de Corrente",
+          "valor": "Dimensionado para transformadores de grande potência"
+        },
+        {
+          "rotulo": "Classe de Encordoamento",
+          "valor": "Classe 5 (Extra Flexível)."
+        }
+      ],
+      "destaques": [
+        {
+          "rotulo": "Material do Condutor",
+          "valor": "Cobre eletrolítico nu"
+        },
+        {
+          "rotulo": "Isolamento",
+          "valor": "HEPR 90°C, Capa Externa em PVC"
+        },
+        {
+          "rotulo": "Classe de Encordoamento",
+          "valor": "Classe 5 (Extra Flexível)."
+        }
+      ],
+      "marcasReferencia": [],
+      "modelosReferencia": [],
+      "opcoes": [],
+      "facetas": {
+        "aplicacao": [
+          "Alimentação e distribuição de energia"
+        ],
+        "corrente": [],
+        "temperatura": [],
+        "material": [
+          "Cobre"
+        ],
+        "sinal": []
+      },
+      "aplicacao": "Alimentação trifásica primária (com aterramento) da rede até a máquina, suportando alta corrente de irrupção.",
+      "nomeInternacional": "Heavy Duty Flexible Power Cable 4x50mm² HEPR 1kV",
+      "ncm": "8544.49.00",
+      "imagens": [
+        {
+          "src": "assets/images/produtos/eletrica/004-cabo-de-alimentacao-flexivel-4x50mm2/01.webp",
+          "thumb": "assets/images/produtos/eletrica/004-cabo-de-alimentacao-flexivel-4x50mm2/01-600.webp",
+          "largura": 1080,
+          "altura": 1080,
+          "fundo": "#d0d0d0",
+          "alt": "Cabo de Alimentação Flexível 4x50mm² — fotografia oficial",
+          "origem": "https://hotworkbrasil.com.br/wp-content/uploads/2026/05/5.png"
+        }
+      ],
+      "origem": "https://hotworkbrasil.com.br/produtos/eletrica/",
+      "ordem": 2,
+      "comercial": {
+        "modelo": "venda",
+        "preco": 264.5,
+        "moeda": "BRL",
+        "precoIlustrativo": true,
+        "disponibilidade": null,
+        "estoque": null
+      },
+      "notas": [
+        "Fotografia compartilhada no site de origem com: ID 003 (arquivo 5.png)."
+      ]
+    },
+    {
+      "id": "eletrica-005-cabo-de-interligacao-extensao-triplo",
+      "codigo": "005",
+      "slug": "cabo-de-interligacao-extensao-triplo",
+      "nome": "Cabo de Interligação / Extensão Triplo",
+      "tituloOriginal": "Cabo de Interligação / Extensão Triplo - ID: 005",
+      "categoria": {
+        "slug": "eletrica",
+        "nome": "Elétrica"
+      },
+      "tipo": "Cabos",
+      "resumo": "Conjunto umbilical de cabos de interligação (Spliter/Rabicho) especialmente desenhado para PWHT.",
+      "descricao": "Conjunto umbilical de cabos de interligação (Spliter/Rabicho) especialmente desenhado para PWHT. Integra as linhas de potência e instrumentação em um único chicote. Composto por 3 vias de potência em cobre flexível (16mm², isolação resistente à abrasão) para envio de tensão/corrente à resistência.",
+      "especificacoes": [
+        {
+          "rotulo": "Seção da Potência",
+          "valor": "3 x 16mm² (Cobre Flexível)"
+        },
+        {
+          "rotulo": "Conexões nas pontas",
+          "valor": "Engates rápidos fêmea 60A"
+        },
+        {
+          "rotulo": "Isolamento da Capa",
+          "valor": "Borracha nitrílica ou termoplástico reforçado"
+        }
+      ],
+      "destaques": [
+        {
+          "rotulo": "Seção da Potência",
+          "valor": "3 x 16mm² (Cobre Flexível)"
+        },
+        {
+          "rotulo": "Conexões nas pontas",
+          "valor": "Engates rápidos fêmea 60A"
+        },
+        {
+          "rotulo": "Isolamento da Capa",
+          "valor": "Borracha nitrílica ou termoplástico reforçado"
+        }
+      ],
+      "marcasReferencia": [],
+      "modelosReferencia": [],
+      "opcoes": [],
+      "facetas": {
+        "aplicacao": [
+          "Interligação de resistências"
+        ],
+        "corrente": [
+          "60 A"
+        ],
+        "temperatura": [],
+        "material": [
+          "Cobre"
+        ],
+        "sinal": []
+      },
+      "aplicacao": "Interligação direta entre os painéis de saída do console e as resistências elétricas no campo.",
+      "nomeInternacional": "Triple Splitter Interconnection Cable Assembly (16mm²)",
+      "ncm": "8544.49.00",
+      "imagens": [
+        {
+          "src": "assets/images/produtos/eletrica/005-cabo-de-interligacao-extensao-triplo/01.webp",
+          "thumb": "assets/images/produtos/eletrica/005-cabo-de-interligacao-extensao-triplo/01-600.webp",
+          "largura": 1080,
+          "altura": 1080,
+          "fundo": "#f4f4f4",
+          "alt": "Cabo de Interligação / Extensão Triplo — fotografia oficial",
+          "origem": "https://hotworkbrasil.com.br/wp-content/uploads/2026/05/6.png"
+        }
+      ],
+      "origem": "https://hotworkbrasil.com.br/produtos/eletrica/",
+      "ordem": 3,
+      "comercial": {
+        "modelo": "venda",
+        "preco": 1480.0,
+        "moeda": "BRL",
+        "precoIlustrativo": true,
+        "disponibilidade": null,
+        "estoque": null
+      },
+      "notas": []
+    },
+    {
+      "id": "eletrica-033-cabo-de-interligacao-extensao-duplo",
+      "codigo": "033",
+      "slug": "cabo-de-interligacao-extensao-duplo",
+      "nome": "Cabo de Interligação / Extensão Duplo",
+      "tituloOriginal": "Cabo de Interligação / Extensão Duplo - ID: 033",
+      "categoria": {
+        "slug": "eletrica",
+        "nome": "Elétrica"
+      },
+      "tipo": "Cabos",
+      "resumo": "Conjunto umbilical de cabos de interligação de alta capacidade (Heavy Duty Splitter).",
+      "descricao": "Conjunto umbilical de cabos de interligação de alta capacidade (Heavy Duty Splitter). Especialmente dimensionado para reduzir quedas de tensão e sobreaquecimento em longas distâncias ou ao alimentar resistências de maior potência. É composto por 2 vias de potência extra flexíveis em cobre (seção reforçada de 35mm² com isolação em borracha/HEPR altamente resistente à abrasão mecânica) e 1 via de instrumentação incorporada (Cabo de compensação Tipo K) para o retorno preciso do sinal de temperatura.",
+      "especificacoes": [
+        {
+          "rotulo": "Seção da Potência",
+          "valor": "2x 35mm² (Cobre Eletrolítico Classe 5)"
+        },
+        {
+          "rotulo": "Seção de Instrumentação",
+          "valor": "1x Cabo Compensado Tipo K (Cromel/Alumel)"
+        },
+        {
+          "rotulo": "Isolamento Externo",
+          "valor": "Borracha vulcanizada ou HEPR para trabalho pesado"
+        },
+        {
+          "rotulo": "Conexões Típicas",
+          "valor": "Engate de Painel (300A) numa ponta e Terminações Camlock Fêmea (60A) na outra, mais conectores termopar padrão ANSI."
+        }
+      ],
+      "destaques": [
+        {
+          "rotulo": "Seção da Potência",
+          "valor": "2x 35mm² (Cobre Eletrolítico Classe 5)"
+        },
+        {
+          "rotulo": "Seção de Instrumentação",
+          "valor": "1x Cabo Compensado Tipo K (Cromel/Alumel)"
+        },
+        {
+          "rotulo": "Isolamento Externo",
+          "valor": "Borracha vulcanizada ou HEPR para trabalho pesado"
+        }
+      ],
+      "marcasReferencia": [],
+      "modelosReferencia": [],
+      "opcoes": [],
+      "facetas": {
+        "aplicacao": [
+          "Interligação de resistências"
+        ],
+        "corrente": [
+          "60 A",
+          "300 A"
+        ],
+        "temperatura": [],
+        "material": [
+          "Cobre"
+        ],
+        "sinal": [
+          "Termopar Tipo K"
+        ]
+      },
+      "aplicacao": "Interligação principal de alta corrente entre as saídas do equipamento PWHT e as resistências no campo, incluindo o transporte seguro do sinal térmico.",
+      "nomeInternacional": "Heavy Duty Twin Splitter Interconnection Cable (35mm²) with Thermocouple Wire",
+      "ncm": "8544.42.00",
+      "imagens": [
+        {
+          "src": "assets/images/produtos/eletrica/033-cabo-de-interligacao-extensao-duplo/01.webp",
+          "thumb": "assets/images/produtos/eletrica/033-cabo-de-interligacao-extensao-duplo/01-600.webp",
+          "largura": 1080,
+          "altura": 1080,
+          "fundo": "#d5d5d6",
+          "alt": "Cabo de Interligação / Extensão Duplo — fotografia oficial",
+          "origem": "https://hotworkbrasil.com.br/wp-content/uploads/2026/05/36.png"
+        }
+      ],
+      "origem": "https://hotworkbrasil.com.br/produtos/eletrica/",
+      "ordem": 4,
+      "comercial": {
+        "modelo": "venda",
+        "preco": 2350.0,
+        "moeda": "BRL",
+        "precoIlustrativo": true,
+        "disponibilidade": null,
+        "estoque": null
+      },
+      "notas": []
+    },
+    {
+      "id": "eletrica-007-conector-de-painel-e-cabo-300a",
+      "codigo": "007",
+      "slug": "conector-de-painel-e-cabo-300a",
+      "nome": "Conector de Painel e Cabo (300A)",
+      "tituloOriginal": "Conector de Painel e Cabo (300A) - ID: 007",
+      "categoria": {
+        "slug": "eletrica",
+        "nome": "Elétrica"
+      },
+      "tipo": "Conectores",
+      "resumo": "Conector de potência unipolar de alta amperagem tipo Camlock padrão industrial (compatível Steck/Panelock).",
+      "descricao": "Conector de potência unipolar de alta amperagem tipo Camlock padrão industrial (compatível Steck/Panelock). Construído com pinos de liga de cobre tratada para mínima resistência de contato (evitando pontos quentes). Carcaça em borracha termoplástica de alto impacto. Sistema de trava rotativa garante fixação sob vibração.",
+      "especificacoes": [
+        {
+          "rotulo": "Capacidade Contínua",
+          "valor": "300 Amperes"
+        },
+        {
+          "rotulo": "Tensão Máxima de Trabalho",
+          "valor": "600V"
+        },
+        {
+          "rotulo": "Material do Contato",
+          "valor": "Liga de cobre estanhado"
+        },
+        {
+          "rotulo": "Isolamento",
+          "valor": "Borracha termoplástica (Neoprene/Hypalon)"
+        },
+        {
+          "rotulo": "Montagem",
+          "valor": "Versões para Painel (flange) e Linha (Cabo)"
+        }
+      ],
+      "destaques": [
+        {
+          "rotulo": "Capacidade Contínua",
+          "valor": "300 Amperes"
+        },
+        {
+          "rotulo": "Tensão Máxima de Trabalho",
+          "valor": "600V"
+        },
+        {
+          "rotulo": "Material do Contato",
+          "valor": "Liga de cobre estanhado"
+        }
+      ],
+      "marcasReferencia": [],
+      "modelosReferencia": [],
+      "opcoes": [
+        {
+          "nome": "Montagem",
+          "valores": [
+            "Painel (flange)",
+            "Linha (Cabo)"
+          ]
+        }
+      ],
+      "facetas": {
+        "aplicacao": [
+          "Alimentação e distribuição de energia"
+        ],
+        "corrente": [
+          "300 A"
+        ],
+        "temperatura": [],
+        "material": [
+          "Cobre"
+        ],
+        "sinal": []
+      },
+      "aplicacao": "Saídas de potência bruta no painel da máquina de PWHT e conexão primária dos cabos umbilicais.",
+      "nomeInternacional": "Heavy Duty Panel & Cable Power Connector 300A",
+      "ncm": "8536.90.90",
+      "imagens": [
+        {
+          "src": "assets/images/produtos/eletrica/007-conector-de-painel-e-cabo-300a/01.webp",
+          "thumb": "assets/images/produtos/eletrica/007-conector-de-painel-e-cabo-300a/01-600.webp",
+          "largura": 1080,
+          "altura": 1080,
+          "fundo": "#e5e5e4",
+          "alt": "Conector de Painel e Cabo (300A) — fotografia oficial 1 de 2",
+          "origem": "https://hotworkbrasil.com.br/wp-content/uploads/2026/05/9.png"
+        },
+        {
+          "src": "assets/images/produtos/eletrica/007-conector-de-painel-e-cabo-300a/02.webp",
+          "thumb": "assets/images/produtos/eletrica/007-conector-de-painel-e-cabo-300a/02-600.webp",
+          "largura": 1080,
+          "altura": 1080,
+          "fundo": "#f0f0f2",
+          "alt": "Conector de Painel e Cabo (300A) — fotografia oficial 2 de 2",
+          "origem": "https://hotworkbrasil.com.br/wp-content/uploads/2026/05/8.png"
+        }
+      ],
+      "origem": "https://hotworkbrasil.com.br/produtos/eletrica/",
+      "ordem": 5,
+      "comercial": {
+        "modelo": "venda",
+        "preco": 389.0,
+        "moeda": "BRL",
+        "precoIlustrativo": true,
+        "disponibilidade": null,
+        "estoque": null
+      },
+      "notas": []
+    },
+    {
+      "id": "eletrica-008-contator-tripolar-de-potencia-65a",
+      "codigo": "008",
+      "slug": "contator-tripolar-de-potencia-65a",
+      "nome": "Contator Tripolar de Potência 65A",
+      "tituloOriginal": "Contator Tripolar de Potência 65A - ID: 008",
+      "categoria": {
+        "slug": "eletrica",
+        "nome": "Elétrica"
+      },
+      "tipo": "Contatores",
+      "resumo": "Contator eletromagnético tripolar de alto desempenho (Categoria AC-1 / AC-3), projetado para suportar milhões de ciclos de chaveamento em cargas resistivas (aquecimento).",
+      "descricao": "Contator eletromagnético tripolar de alto desempenho (Categoria AC-1 / AC-3), projetado para suportar milhões de ciclos de chaveamento em cargas resistivas (aquecimento). Corpo compacto com supressor de surto opcional. Câmara de extinção de arco voltaico otimizada para aumentar a vida útil dos contatos de prata.",
+      "especificacoes": [
+        {
+          "rotulo": "Corrente Nominal In (AC-1 / Resistivo)",
+          "valor": "Superior a 65A"
+        },
+        {
+          "rotulo": "Corrente Nominal (AC-3)",
+          "valor": "65A"
+        },
+        {
+          "rotulo": "Tensão da Bobina (Comando)",
+          "valor": "220V AC ou 24V DC"
+        },
+        {
+          "rotulo": "Contatos Auxiliares Integrados",
+          "valor": "1 NA (Normal Aberto) + 1 NF (Normal Fechado)"
+        },
+        {
+          "rotulo": "Modelo Ref",
+          "valor": "WEG Linha CWB (CWB65)"
+        }
+      ],
+      "destaques": [
+        {
+          "rotulo": "Corrente Nominal (AC-3)",
+          "valor": "65A"
+        },
+        {
+          "rotulo": "Tensão da Bobina (Comando)",
+          "valor": "220V AC ou 24V DC"
+        },
+        {
+          "rotulo": "Modelo Ref",
+          "valor": "WEG Linha CWB (CWB65)"
+        }
+      ],
+      "marcasReferencia": [
+        "WEG"
+      ],
+      "modelosReferencia": [
+        "WEG Linha CWB (CWB65)"
+      ],
+      "opcoes": [
+        {
+          "nome": "Tensão da bobina (comando)",
+          "valores": [
+            "220V AC",
+            "24V DC"
+          ]
+        }
+      ],
+      "facetas": {
+        "aplicacao": [
+          "Chaveamento e proteção elétrica"
+        ],
+        "corrente": [
+          "65 A"
+        ],
+        "temperatura": [],
+        "material": [],
+        "sinal": []
+      },
+      "aplicacao": "Chaveamento elétrico de potência (liga/desliga) das zonas de aquecimento, obedecendo aos pulsos do Controlador PID.",
+      "nomeInternacional": "Three-Pole Power Contactor 65A (AC-1/AC-3)",
+      "ncm": "8536.49.00",
+      "imagens": [
+        {
+          "src": "assets/images/produtos/eletrica/008-contator-tripolar-de-potencia-65a/01.webp",
+          "thumb": "assets/images/produtos/eletrica/008-contator-tripolar-de-potencia-65a/01-600.webp",
+          "largura": 1080,
+          "altura": 1080,
+          "fundo": "#d9d9d9",
+          "alt": "Contator Tripolar de Potência 65A — fotografia oficial",
+          "origem": "https://hotworkbrasil.com.br/wp-content/uploads/2026/05/10.png"
+        }
+      ],
+      "origem": "https://hotworkbrasil.com.br/produtos/eletrica/",
+      "ordem": 6,
+      "comercial": {
+        "modelo": "venda",
+        "preco": 742.0,
+        "moeda": "BRL",
+        "precoIlustrativo": true,
+        "disponibilidade": null,
+        "estoque": null
+      },
+      "notas": []
+    },
+    {
+      "id": "eletrica-010-disjuntor-caixa-moldada-tripolar-weg-125a-modelo-dwp250l-125",
+      "codigo": "010",
+      "slug": "disjuntor-caixa-moldada-tripolar-weg-125a-modelo-dwp250l-125",
+      "nome": "Disjuntor Caixa Moldada Tripolar WEG 125A Modelo DWP250L-125-3",
+      "tituloOriginal": "Disjuntor Caixa Moldada Tripolar WEG 125A Modelo DWP250L-125-3 - ID: 010",
+      "categoria": {
+        "slug": "eletrica",
+        "nome": "Elétrica"
+      },
+      "tipo": "Disjuntores",
+      "resumo": "Disjuntor termomagnético em caixa moldada para proteção principal de painéis de máquina.",
+      "descricao": "Disjuntor termomagnético em caixa moldada para proteção principal de painéis de máquina. Fornece desarme preciso contra sobrecargas severas (bimetal) e curto-circuitos (bobina magnética). Fabricado em termoplástico autoextinguível anti-chama. Possui alta capacidade de interrupção em curto-circuito (Icu).",
+      "especificacoes": [
+        {
+          "rotulo": "Número de Polos",
+          "valor": "3 (Trifásico)"
+        },
+        {
+          "rotulo": "Corrente Nominal (In)",
+          "valor": "125A ou 150A"
+        },
+        {
+          "rotulo": "Capacidade de Interrupção (Icu)",
+          "valor": "20kA (mínimo)"
+        },
+        {
+          "rotulo": "Fixação",
+          "valor": "Parafusos no fundo do painel (Placa de Montagem)"
+        },
+        {
+          "rotulo": "Série Ref",
+          "valor": "WEG DWP"
+        }
+      ],
+      "destaques": [
+        {
+          "rotulo": "Corrente Nominal (In)",
+          "valor": "125A ou 150A"
+        },
+        {
+          "rotulo": "Capacidade de Interrupção (Icu)",
+          "valor": "20kA (mínimo)"
+        },
+        {
+          "rotulo": "Número de Polos",
+          "valor": "3 (Trifásico)"
+        }
+      ],
+      "marcasReferencia": [
+        "WEG"
+      ],
+      "modelosReferencia": [
+        "DWP250L-125-3",
+        "Série WEG DWP"
+      ],
+      "opcoes": [
+        {
+          "nome": "Corrente nominal (In)",
+          "valores": [
+            "125A",
+            "150A"
+          ]
+        }
+      ],
+      "facetas": {
+        "aplicacao": [
+          "Chaveamento e proteção elétrica"
+        ],
+        "corrente": [
+          "125 A",
+          "150 A"
+        ],
+        "temperatura": [],
+        "material": [],
+        "sinal": []
+      },
+      "aplicacao": "Chave geral de liga/desliga da máquina e proteção primária de entrada do quadro elétrico.",
+      "nomeInternacional": "Molded Case Circuit Breaker (MCCB) 3-Pole 125A or 150A",
+      "ncm": "8536.20.00",
+      "imagens": [
+        {
+          "src": "assets/images/produtos/eletrica/010-disjuntor-caixa-moldada-tripolar-weg-125/01.webp",
+          "thumb": "assets/images/produtos/eletrica/010-disjuntor-caixa-moldada-tripolar-weg-125/01-600.webp",
+          "largura": 1080,
+          "altura": 1080,
+          "fundo": "#e0dfe2",
+          "alt": "Disjuntor Caixa Moldada Tripolar WEG 125A Modelo DWP250L-125-3 — fotografia oficial",
+          "origem": "https://hotworkbrasil.com.br/wp-content/uploads/2026/05/12.png"
+        }
+      ],
+      "origem": "https://hotworkbrasil.com.br/produtos/eletrica/",
+      "ordem": 7,
+      "comercial": {
+        "modelo": "venda",
+        "preco": 1289.0,
+        "moeda": "BRL",
+        "precoIlustrativo": true,
+        "disponibilidade": null,
+        "estoque": null
+      },
+      "notas": [
+        "O título informa 125A e o modelo DWP250L-125-3; os atributos informam \"125A ou 150A\"."
+      ]
+    },
+    {
+      "id": "eletrica-027-barra-chata-de-cobre-eletrolitico-barramento",
+      "codigo": "027",
+      "slug": "barra-chata-de-cobre-eletrolitico-barramento",
+      "nome": "Barra Chata de Cobre Eletrolítico (Barramento)",
+      "tituloOriginal": "Barra Chata de Cobre Eletrolítico (Barramento) - ID: 027",
+      "categoria": {
+        "slug": "eletrica",
+        "nome": "Elétrica"
+      },
+      "tipo": "Barramentos",
+      "resumo": "Perfil retangular (barra chata) trefilado e cortado de Cobre Eletrolítico puro (pureza mínima de 99,9% Cu).",
+      "descricao": "Perfil retangular (barra chata) trefilado e cortado de Cobre Eletrolítico puro (pureza mínima de 99,9% Cu). Apresenta a mais baixa resistência elétrica possível, evitando perdas por Efeito Joule. Suas bordas arredondadas facilitam o trabalho do montador e evitam fuga de corrente (efeito corona).",
+      "especificacoes": [
+        {
+          "rotulo": "Material",
+          "valor": "Cobre Eletrolítico Rígido (Nu)"
+        },
+        {
+          "rotulo": "Dimensões da Seção",
+          "valor": "1\" polegada (25.4mm) x 1/8\" polegada (3.17mm)"
+        },
+        {
+          "rotulo": "Fornecimento",
+          "valor": "Barras lineares de 3 a 6 metros"
+        },
+        {
+          "rotulo": "Tratamento opcional",
+          "valor": "Pode ser estanhada ou termo-contrátil."
+        }
+      ],
+      "destaques": [
+        {
+          "rotulo": "Material",
+          "valor": "Cobre Eletrolítico Rígido (Nu)"
+        },
+        {
+          "rotulo": "Dimensões da Seção",
+          "valor": "1\" polegada (25.4mm) x 1/8\" polegada (3.17mm)"
+        },
+        {
+          "rotulo": "Fornecimento",
+          "valor": "Barras lineares de 3 a 6 metros"
+        }
+      ],
+      "marcasReferencia": [],
+      "modelosReferencia": [],
+      "opcoes": [],
+      "facetas": {
+        "aplicacao": [
+          "Montagem de painéis e quadros"
+        ],
+        "corrente": [],
+        "temperatura": [],
+        "material": [
+          "Cobre"
+        ],
+        "sinal": []
+      },
+      "aplicacao": "Criação do esqueleto elétrico de alta corrente (Barramento Geral de Fases e Neutro/Terra) interno ao quadro.",
+      "nomeInternacional": "Solid Electrolytic Copper Flat Busbar 1\" x 1/8\"",
+      "ncm": "7407.10.10",
+      "imagens": [
+        {
+          "src": "assets/images/produtos/eletrica/027-barra-chata-de-cobre-eletrolitico-barram/01.webp",
+          "thumb": "assets/images/produtos/eletrica/027-barra-chata-de-cobre-eletrolitico-barram/01-600.webp",
+          "largura": 1080,
+          "altura": 1080,
+          "fundo": "#eae1dd",
+          "alt": "Barra Chata de Cobre Eletrolítico (Barramento) — fotografia oficial",
+          "origem": "https://hotworkbrasil.com.br/wp-content/uploads/2026/05/30.png"
+        }
+      ],
+      "origem": "https://hotworkbrasil.com.br/produtos/eletrica/",
+      "ordem": 8,
+      "comercial": {
+        "modelo": "venda",
+        "preco": 318.0,
+        "moeda": "BRL",
+        "precoIlustrativo": true,
+        "disponibilidade": null,
+        "estoque": null
+      },
+      "notas": []
+    },
+    {
+      "id": "eletrica-009-contator-de-potencia-para-alta-corrente-sw-200a-pinos-roscad",
+      "codigo": "009",
+      "slug": "contator-de-potencia-para-alta-corrente-sw-200a-pinos-roscad",
+      "nome": "Contator de Potência para Alta Corrente SW 200A (Pinos Roscados)",
+      "tituloOriginal": "Contator de Potência para Alta Corrente SW 200A (Pinos Roscados) - ID: 009",
+      "categoria": {
+        "slug": "eletrica",
+        "nome": "Elétrica"
+      },
+      "tipo": "Contatores",
+      "resumo": "Contator eletromagnético de alta capacidade (Heavy Duty), projetado especificamente para manobra de cargas resistivas muito pesadas em circuitos de alta corrente.",
+      "descricao": "Contator eletromagnético de alta capacidade (Heavy Duty), projetado especificamente para manobra de cargas resistivas muito pesadas em circuitos de alta corrente. Destaca-se pelos seus terminais principais de potência compostos por robustos pinos roscados (Studs) em liga de latão/cobre. Esse design permite a conexão mecânica de cabos de altíssima bitola utilizando terminais tipo 'olhal', o que garante uma área de contato excepcional, anulando o risco de derretimento do borne. O circuito de acionamento (bobina) utiliza conectores tipo Faston e inclui um componente supressor de surto (Diodo/Varistor) pré-instalado de fábrica, protegendo as saídas sensíveis do Controlador PID contra picos de tensão reversa.",
+      "especificacoes": [
+        {
+          "rotulo": "Terminais de Potência",
+          "valor": "Pinos roscados maciços de latão (c/ arruelas de pressão e porcas)"
+        },
+        {
+          "rotulo": "Terminais da Bobina",
+          "valor": "Engate rápido tipo Faston com Supressor de Surto (Snubber) integrado"
+        },
+        {
+          "rotulo": "Tipo de Chaveamento",
+          "valor": "Alta capacidade de corrente de ruptura (Típico 100A a 300A dependendo do modelo exato)"
+        },
+        {
+          "rotulo": "Montagem",
+          "valor": "Base com suporte metálico flangeado para fixação no fundo do painel."
+        }
+      ],
+      "destaques": [
+        {
+          "rotulo": "Terminais de Potência",
+          "valor": "Pinos roscados maciços de latão (c/ arruelas de pressão e porcas)"
+        },
+        {
+          "rotulo": "Terminais da Bobina",
+          "valor": "Engate rápido tipo Faston com Supressor de Surto (Snubber) integrado"
+        },
+        {
+          "rotulo": "Tipo de Chaveamento",
+          "valor": "Alta capacidade de corrente de ruptura (Típico 100A a 300A dependendo do modelo exato)"
+        }
+      ],
+      "marcasReferencia": [],
+      "modelosReferencia": [],
+      "opcoes": [],
+      "facetas": {
+        "aplicacao": [
+          "Chaveamento e proteção elétrica"
+        ],
+        "corrente": [
+          "200 A"
+        ],
+        "temperatura": [],
+        "material": [],
+        "sinal": []
+      },
+      "aplicacao": "Chaveamento (liga/desliga) da energia bruta de alta amperagem direcionada aos cabos das resistências elétricas. Ideal para substituição em consoles de PWHT mais antigos ou de altíssima capacidade.",
+      "nomeInternacional": "Heavy Duty High-Current Contactor with Stud Terminals",
+      "ncm": "8536.49.00",
+      "imagens": [
+        {
+          "src": "assets/images/produtos/eletrica/009-contator-de-potencia-para-alta-corrente/01.webp",
+          "thumb": "assets/images/produtos/eletrica/009-contator-de-potencia-para-alta-corrente/01-600.webp",
+          "largura": 1080,
+          "altura": 1080,
+          "fundo": "#d1d0d1",
+          "alt": "Contator de Potência para Alta Corrente SW 200A (Pinos Roscados) — fotografia oficial",
+          "origem": "https://hotworkbrasil.com.br/wp-content/uploads/2026/05/11.png"
+        }
+      ],
+      "origem": "https://hotworkbrasil.com.br/produtos/eletrica/",
+      "ordem": 9,
+      "comercial": {
+        "modelo": "venda",
+        "preco": 1960.0,
+        "moeda": "BRL",
+        "precoIlustrativo": true,
+        "disponibilidade": null,
+        "estoque": null
+      },
+      "notas": [
+        "O título informa \"SW 200A\"; o atributo \"Tipo de Chaveamento\" cita faixa típica de 100A a 300A conforme o modelo exato."
+      ]
+    },
+    {
+      "id": "suprimentos-gerais-012-fita-de-aco-para-fixacao-inox-galvanizado",
+      "codigo": "012",
+      "slug": "fita-de-aco-para-fixacao-inox-galvanizado",
+      "nome": "Fita de Aço para Fixação (Inox/Galvanizado)",
+      "tituloOriginal": "Fita de Aço para Fixação (Inox/Galvanizado) - ID: 012",
+      "categoria": {
+        "slug": "suprimentos-gerais",
+        "nome": "Suprimentos Gerais"
+      },
+      "tipo": "Fitas e selos de fixação",
+      "resumo": "Bobina de fita metálica estrutural para arqueamento. Disponível em Aço Galvanizado (para uso geral) ou Aço Inoxidável 304/316 (mandatório para ciclos de temperatura extremamente altos e tubulações de ligas especiais para evitar contaminação por carbono).",
+      "descricao": "Bobina de fita metálica estrutural para arqueamento. Disponível em Aço Galvanizado (para uso geral) ou Aço Inoxidável 304/316 (mandatório para ciclos de temperatura extremamente altos e tubulações de ligas especiais para evitar contaminação por carbono). Possui bordas arredondadas e não cortantes para segurança do montador.",
+      "especificacoes": [
+        {
+          "rotulo": "Material Ofertado",
+          "valor": "Aço Inoxidável AISI 304 ou Aço Galvanizado"
+        },
+        {
+          "rotulo": "Larguras",
+          "valor": "1/2 polegada (12.7mm) ou 5/8 polegada (16mm)"
+        },
+        {
+          "rotulo": "Espessura",
+          "valor": "0.5mm a 0.8mm"
+        },
+        {
+          "rotulo": "Resistência à Tração",
+          "valor": "Alta carga de ruptura."
+        }
+      ],
+      "destaques": [
+        {
+          "rotulo": "Material Ofertado",
+          "valor": "Aço Inoxidável AISI 304 ou Aço Galvanizado"
+        },
+        {
+          "rotulo": "Larguras",
+          "valor": "1/2 polegada (12.7mm) ou 5/8 polegada (16mm)"
+        },
+        {
+          "rotulo": "Espessura",
+          "valor": "0.5mm a 0.8mm"
+        }
+      ],
+      "marcasReferencia": [],
+      "modelosReferencia": [],
+      "opcoes": [
+        {
+          "nome": "Material",
+          "valores": [
+            "Aço Inoxidável AISI 304",
+            "Aço Galvanizado"
+          ]
+        },
+        {
+          "nome": "Largura",
+          "valores": [
+            "1/2 polegada (12.7mm)",
+            "5/8 polegada (16mm)"
+          ]
+        }
+      ],
+      "facetas": {
+        "aplicacao": [
+          "Fixação e montagem em campo"
+        ],
+        "corrente": [],
+        "temperatura": [],
+        "material": [
+          "Aço inoxidável",
+          "Aço galvanizado"
+        ],
+        "sinal": []
+      },
+      "aplicacao": "Abraçamento mecânico para segurar firmemente as resistências elétricas e as mantas contra a superfície do tubo.",
+      "nomeInternacional": "Stainless Steel / Galvanized Strapping Band Coil",
+      "ncm": "7220.20.90",
+      "imagens": [
+        {
+          "src": "assets/images/produtos/suprimentos-gerais/012-fita-de-aco-para-fixacao-inox-galvanizad/01.webp",
+          "thumb": "assets/images/produtos/suprimentos-gerais/012-fita-de-aco-para-fixacao-inox-galvanizad/01-600.webp",
+          "largura": 1080,
+          "altura": 1080,
+          "fundo": "#c1c1c5",
+          "alt": "Fita de Aço para Fixação (Inox/Galvanizado) — fotografia oficial",
+          "origem": "https://hotworkbrasil.com.br/wp-content/uploads/2026/05/14.png"
+        }
+      ],
+      "origem": "https://hotworkbrasil.com.br/produtos/suprimentos-gerais/",
+      "ordem": 10,
+      "comercial": {
+        "modelo": "venda",
+        "preco": 286.0,
+        "moeda": "BRL",
+        "precoIlustrativo": true,
+        "disponibilidade": null,
+        "estoque": null
+      },
+      "notas": []
+    },
+    {
+      "id": "suprimentos-gerais-013-selo-metalico-fecho-para-fita-de-aco",
+      "codigo": "013",
+      "slug": "selo-metalico-fecho-para-fita-de-aco",
+      "nome": "Selo Metálico (Fecho para Fita de Aço)",
+      "tituloOriginal": "Selo Metálico (Fecho para Fita de Aço) - ID: 013",
+      "categoria": {
+        "slug": "suprimentos-gerais",
+        "nome": "Suprimentos Gerais"
+      },
+      "tipo": "Fitas e selos de fixação",
+      "resumo": "Selo de cravação de segurança tipo VR (sobreposto / aberto) projetado para crimpagem perfeita de fitas de aço sob alta tensão mecânica.",
+      "descricao": "Selo de cravação de segurança tipo VR (sobreposto / aberto) projetado para crimpagem perfeita de fitas de aço sob alta tensão mecânica. Fabricado com ranhuras internas opcionais para melhor aderência à fita (slip resistance). A espessura robusta de 1mm garante que a trava não rompa com a dilatação térmica do vaso/tubo.",
+      "especificacoes": [
+        {
+          "rotulo": "Perfil",
+          "valor": "Aberto (Tipo VR) - Permite inserção após tensionamento"
+        },
+        {
+          "rotulo": "Material",
+          "valor": "Aço Inoxidável ou Aço Galvanizado"
+        },
+        {
+          "rotulo": "Espessura do Selo",
+          "valor": "1mm (Grosso)"
+        },
+        {
+          "rotulo": "Compatibilidade",
+          "valor": "Para fitas de 1/2\" ou 5/8\"."
+        }
+      ],
+      "destaques": [
+        {
+          "rotulo": "Perfil",
+          "valor": "Aberto (Tipo VR) - Permite inserção após tensionamento"
+        },
+        {
+          "rotulo": "Material",
+          "valor": "Aço Inoxidável ou Aço Galvanizado"
+        },
+        {
+          "rotulo": "Espessura do Selo",
+          "valor": "1mm (Grosso)"
+        }
+      ],
+      "marcasReferencia": [],
+      "modelosReferencia": [],
+      "opcoes": [
+        {
+          "nome": "Material",
+          "valores": [
+            "Aço Inoxidável",
+            "Aço Galvanizado"
+          ]
+        },
+        {
+          "nome": "Compatibilidade de fita",
+          "valores": [
+            "1/2\"",
+            "5/8\""
+          ]
+        }
+      ],
+      "facetas": {
+        "aplicacao": [
+          "Fixação e montagem em campo"
+        ],
+        "corrente": [],
+        "temperatura": [],
+        "material": [
+          "Aço inoxidável",
+          "Aço galvanizado"
+        ],
+        "sinal": []
+      },
+      "aplicacao": "Aplicado com alicate selador para fechar (crimpar) definitivamente as extremidades da fita de aço.",
+      "nomeInternacional": "Steel Strapping Push-Type Seal / Clip (1mm Thick)",
+      "ncm": "8309.90.00",
+      "imagens": [
+        {
+          "src": "assets/images/produtos/suprimentos-gerais/013-selo-metalico-fecho-para-fita-de-aco/01.webp",
+          "thumb": "assets/images/produtos/suprimentos-gerais/013-selo-metalico-fecho-para-fita-de-aco/01-600.webp",
+          "largura": 1080,
+          "altura": 1080,
+          "fundo": "#d6d6d6",
+          "alt": "Selo Metálico (Fecho para Fita de Aço) — fotografia oficial",
+          "origem": "https://hotworkbrasil.com.br/wp-content/uploads/2026/05/15.png"
+        }
+      ],
+      "origem": "https://hotworkbrasil.com.br/produtos/suprimentos-gerais/",
+      "ordem": 11,
+      "comercial": {
+        "modelo": "venda",
+        "preco": 94.9,
+        "moeda": "BRL",
+        "precoIlustrativo": true,
+        "disponibilidade": null,
+        "estoque": null
+      },
+      "notas": []
+    },
+    {
+      "id": "suprimentos-gerais-014-resistencia-eletrica-esteira-flexivel-15x10",
+      "codigo": "014",
+      "slug": "resistencia-eletrica-esteira-flexivel-15x10",
+      "nome": "Resistência Elétrica Esteira Flexível (15x10)",
+      "tituloOriginal": "Resistência Elétrica Esteira Flexível (15x10) - ID: 014",
+      "categoria": {
+        "slug": "suprimentos-gerais",
+        "nome": "Suprimentos Gerais"
+      },
+      "tipo": "Resistências elétricas",
+      "resumo": "Elemento de Aquecimento Cerâmico Flexível (FCP - Flexible Ceramic Pad).",
+      "descricao": "Elemento de Aquecimento Cerâmico Flexível (FCP - Flexible Ceramic Pad). O coração do aquecimento é um cabo em liga nobre de Níquel-Cromo (NiCr 80/20), garantindo altíssima durabilidade e distribuição homogênea de calor. O fio é isolado por matriz intertravada de miçangas de Cerâmica de Alta Alumina sinterizada (coloração rosa, indicativo de pureza ~95% Al2O3), o que confere máxima radiação térmica e resistência dielétrica sob fogo.",
+      "especificacoes": [
+        {
+          "rotulo": "Geometria (Matriz)",
+          "valor": "15 elementos (comp.) x 10 elementos (larg.)"
+        },
+        {
+          "rotulo": "Potência Dissipada",
+          "valor": "2.7 kW (2700 Watts)"
+        },
+        {
+          "rotulo": "Tensão de Trabalho Segura",
+          "valor": "60V a 65V (Baixa tensão p/ segurança industrial)"
+        },
+        {
+          "rotulo": "Temperatura Máxima Suportada",
+          "valor": "1050°C"
+        },
+        {
+          "rotulo": "Terminação",
+          "valor": "Rabichos isolados com Conector Fêmea Camlock 60A."
+        }
+      ],
+      "destaques": [
+        {
+          "rotulo": "Geometria (Matriz)",
+          "valor": "15 elementos (comp.) x 10 elementos (larg.)"
+        },
+        {
+          "rotulo": "Potência Dissipada",
+          "valor": "2.7 kW (2700 Watts)"
+        },
+        {
+          "rotulo": "Tensão de Trabalho Segura",
+          "valor": "60V a 65V (Baixa tensão p/ segurança industrial)"
+        }
+      ],
+      "marcasReferencia": [],
+      "modelosReferencia": [],
+      "opcoes": [],
+      "facetas": {
+        "aplicacao": [
+          "Aquecimento"
+        ],
+        "corrente": [
+          "60 A"
+        ],
+        "temperatura": [
+          "1050 °C"
+        ],
+        "material": [
+          "Níquel-Cromo (NiCr 80/20)",
+          "Cerâmica de alta alumina"
+        ],
+        "sinal": []
+      },
+      "aplicacao": "Aquecimento irradiante direto e uniforme da zona de solda. Formato 15x10 é o coringa para tubulações padrão.",
+      "nomeInternacional": "Flexible Ceramic Pad Heater (FCP) 60V 2.7kW - Size 15x10 or 12x08",
+      "ncm": "8516.80.10",
+      "imagens": [
+        {
+          "src": "assets/images/produtos/suprimentos-gerais/014-resistencia-eletrica-esteira-flexivel-15/01.webp",
+          "thumb": "assets/images/produtos/suprimentos-gerais/014-resistencia-eletrica-esteira-flexivel-15/01-600.webp",
+          "largura": 1080,
+          "altura": 1080,
+          "fundo": "#c3c3c3",
+          "alt": "Resistência Elétrica Esteira Flexível (15x10) — fotografia oficial",
+          "origem": "https://hotworkbrasil.com.br/wp-content/uploads/2026/05/16.png"
+        }
+      ],
+      "origem": "https://hotworkbrasil.com.br/produtos/suprimentos-gerais/",
+      "ordem": 12,
+      "comercial": {
+        "modelo": "venda",
+        "preco": 698.0,
+        "moeda": "BRL",
+        "precoIlustrativo": true,
+        "disponibilidade": null,
+        "estoque": null
+      },
+      "notas": [
+        "O título informa o formato 15x10; o nome internacional cita \"Size 15x10 or 12x08\"."
+      ]
+    },
+    {
+      "id": "suprimentos-gerais-015-resistencia-eletrica-esteira-flexivel-larga-21x07",
+      "codigo": "015",
+      "slug": "resistencia-eletrica-esteira-flexivel-larga-21x07",
+      "nome": "Resistência Elétrica Esteira Flexível Larga (21x07)",
+      "tituloOriginal": "Resistência Elétrica Esteira Flexível Larga (21x07) - ID: 015",
+      "categoria": {
+        "slug": "suprimentos-gerais",
+        "nome": "Suprimentos Gerais"
+      },
+      "tipo": "Resistências elétricas",
+      "resumo": "Elemento de Aquecimento Cerâmico Flexível (FCP) em formato estreito e muito alongado.",
+      "descricao": "Elemento de Aquecimento Cerâmico Flexível (FCP) em formato estreito e muito alongado. Utiliza a mesma liga superior de Níquel-Cromo (NiCr 80/20) e as miçangas de Cerâmica Sinterizada de Alta Alumina (rosa). Ideal para ser enrolada ao longo de eixos finos ou cobrir circunferências amplas (soldas de flanges ou chifres de tubos) onde uma esteira quadrada não se acomoda bem.",
+      "especificacoes": [
+        {
+          "rotulo": "Geometria (Matriz)",
+          "valor": "21 elementos (comp.) x 07 elementos (larg.)"
+        },
+        {
+          "rotulo": "Potência Dissipada",
+          "valor": "2.7 kW"
+        },
+        {
+          "rotulo": "Tensão de Trabalho Segura",
+          "valor": "60V a 65V"
+        },
+        {
+          "rotulo": "Material Isolante",
+          "valor": "Cerâmica Alta Alumina (Rosa)"
+        },
+        {
+          "rotulo": "Temperatura Máxima Suportada",
+          "valor": "1050°C"
+        }
+      ],
+      "destaques": [
+        {
+          "rotulo": "Geometria (Matriz)",
+          "valor": "21 elementos (comp.) x 07 elementos (larg.)"
+        },
+        {
+          "rotulo": "Potência Dissipada",
+          "valor": "2.7 kW"
+        },
+        {
+          "rotulo": "Tensão de Trabalho Segura",
+          "valor": "60V a 65V"
+        }
+      ],
+      "marcasReferencia": [],
+      "modelosReferencia": [],
+      "opcoes": [],
+      "facetas": {
+        "aplicacao": [
+          "Aquecimento"
+        ],
+        "corrente": [],
+        "temperatura": [
+          "1050 °C"
+        ],
+        "material": [
+          "Níquel-Cromo (NiCr 80/20)",
+          "Cerâmica de alta alumina"
+        ],
+        "sinal": []
+      },
+      "aplicacao": "Aquecimento de geometrias complexas, flanges estreitos ou tubos de grande diâmetro que demandam cintamento longo.",
+      "nomeInternacional": "Long Profile Flexible Ceramic Pad Heater 60V 2.7kW - Size 21x07",
+      "ncm": "8516.80.10",
+      "imagens": [
+        {
+          "src": "assets/images/produtos/suprimentos-gerais/015-resistencia-eletrica-esteira-flexivel-la/01.webp",
+          "thumb": "assets/images/produtos/suprimentos-gerais/015-resistencia-eletrica-esteira-flexivel-la/01-600.webp",
+          "largura": 1438,
+          "altura": 1093,
+          "fundo": "#f4f4f4",
+          "alt": "Resistência Elétrica Esteira Flexível Larga (21x07) — fotografia oficial",
+          "origem": "https://hotworkbrasil.com.br/wp-content/uploads/2026/05/1a1dd54d-369a-4b11-9d9a-2ea6859c3f36.jpg"
+        }
+      ],
+      "origem": "https://hotworkbrasil.com.br/produtos/suprimentos-gerais/",
+      "ordem": 13,
+      "comercial": {
+        "modelo": "venda",
+        "preco": 734.0,
+        "moeda": "BRL",
+        "precoIlustrativo": true,
+        "disponibilidade": null,
+        "estoque": null
+      },
+      "notas": []
+    },
+    {
+      "id": "suprimentos-gerais-028-manta-de-fibra-ceramica-1-25mm-2-50mm",
+      "codigo": "028",
+      "slug": "manta-de-fibra-ceramica-1-25mm-2-50mm",
+      "nome": "Manta de Fibra Cerâmica 1\" (25mm) / 2\" (50mm)",
+      "tituloOriginal": "Manta de Fibra Cerâmica 1\" (25mm) / 2\" (50mm) - ID: 028",
+      "categoria": {
+        "slug": "suprimentos-gerais",
+        "nome": "Suprimentos Gerais"
+      },
+      "tipo": "Isolantes térmicos",
+      "resumo": "Isolante térmico de alta tecnologia refratária. Manta flexível agulhada produzida a partir de fibras cerâmicas inorgânicas sopradas de alta pureza.",
+      "descricao": "Isolante térmico de alta tecnologia refratária. Manta flexível agulhada produzida a partir de fibras cerâmicas inorgânicas sopradas de alta pureza. Totalmente isenta de amianto (Asbestos-Free). Oferece excepcional resistência a choques térmicos, baixíssima condutividade de calor e excelente estabilidade estrutural até 1260°C. Esta espessura de 1 polegada é a mais versátil para envelopamento de tubulações.",
+      "especificacoes": [
+        {
+          "rotulo": "Espessura",
+          "valor": "1\" polegada (Aprox. 25.4mm) ou"
+        },
+        {
+          "rotulo": "Espessura",
+          "valor": "2\" polegada (Aprox. 50.8mm)"
+        },
+        {
+          "rotulo": "Densidades Padrão",
+          "valor": "96 kg/m³ ou 128 kg/m³ (Alta capacidade de retenção)"
+        },
+        {
+          "rotulo": "Temperatura Máxima de Trabalho",
+          "valor": "1260°C"
+        },
+        {
+          "rotulo": "Apresentação",
+          "valor": "Caixa contendo rolos contínuos."
+        }
+      ],
+      "destaques": [
+        {
+          "rotulo": "Espessura",
+          "valor": "1\" polegada (Aprox. 25.4mm) ou"
+        },
+        {
+          "rotulo": "Densidades Padrão",
+          "valor": "96 kg/m³ ou 128 kg/m³ (Alta capacidade de retenção)"
+        },
+        {
+          "rotulo": "Temperatura Máxima de Trabalho",
+          "valor": "1260°C"
+        }
+      ],
+      "marcasReferencia": [],
+      "modelosReferencia": [],
+      "opcoes": [
+        {
+          "nome": "Espessura",
+          "valores": [
+            "1\" (aprox. 25.4mm)",
+            "2\" (aprox. 50.8mm)"
+          ]
+        },
+        {
+          "nome": "Densidade",
+          "valores": [
+            "96 kg/m³",
+            "128 kg/m³"
+          ]
+        }
+      ],
+      "facetas": {
+        "aplicacao": [
+          "Isolamento térmico"
+        ],
+        "corrente": [],
+        "temperatura": [
+          "1260 °C"
+        ],
+        "material": [
+          "Fibra cerâmica"
+        ],
+        "sinal": []
+      },
+      "aplicacao": "Envolver a peça metálica e a resistência elétrica, retendo o calor para atingir o patamar térmico sem desperdício de energia.",
+      "nomeInternacional": "Ceramic Fiber Insulation Blanket 1\" Thick (96 or 128 kg/m³) or 2\" Thick (96 or 128 kg/m³)",
+      "ncm": "6806.10.00",
+      "imagens": [
+        {
+          "src": "assets/images/produtos/suprimentos-gerais/028-manta-de-fibra-ceramica-1-25mm-2-50mm/01.webp",
+          "thumb": "assets/images/produtos/suprimentos-gerais/028-manta-de-fibra-ceramica-1-25mm-2-50mm/01-600.webp",
+          "largura": 1080,
+          "altura": 1080,
+          "fundo": "#98989d",
+          "alt": "Manta de Fibra Cerâmica 1\" (25mm) / 2\" (50mm) — fotografia oficial",
+          "origem": "https://hotworkbrasil.com.br/wp-content/uploads/2026/05/31.png"
+        }
+      ],
+      "origem": "https://hotworkbrasil.com.br/produtos/suprimentos-gerais/",
+      "ordem": 14,
+      "comercial": {
+        "modelo": "venda",
+        "preco": 412.0,
+        "moeda": "BRL",
+        "precoIlustrativo": true,
+        "disponibilidade": null,
+        "estoque": null
+      },
+      "notas": []
+    },
+    {
+      "id": "suprimentos-gerais-020-fio-de-niquel-cromo-liga-nicr-80-20",
+      "codigo": "020",
+      "slug": "fio-de-niquel-cromo-liga-nicr-80-20",
+      "nome": "Fio de Níquel-Cromo (Liga NiCr 80/20)",
+      "tituloOriginal": "Fio de Níquel-Cromo (Liga NiCr 80/20) - ID: 020",
+      "categoria": {
+        "slug": "suprimentos-gerais",
+        "nome": "Suprimentos Gerais"
+      },
+      "tipo": "Fios",
+      "resumo": "Fio de liga metálica nobre para resistências, composta estritamente por 80% de Níquel e 20% de Cromo (NiCr 80/20).",
+      "descricao": "Fio de liga metálica nobre para resistências, composta estritamente por 80% de Níquel e 20% de Cromo (NiCr 80/20). Este material apresenta altíssima resistividade elétrica e excepcional resistência à oxidação, mesmo operando em brasa. É a matéria-prima primária ('alma') das resistências cerâmicas flexíveis (FCP), transformando a energia elétrica de baixa tensão (60V) em intenso calor irradiante por Efeito Joule.",
+      "especificacoes": [
+        {
+          "rotulo": "Composição Química",
+          "valor": "80% Níquel (Ni) / 20% Cromo (Cr)"
+        },
+        {
+          "rotulo": "Diâmetros Comuns",
+          "valor": "2.052mm (AWG 12), 2.500mm ou 2.600mm"
+        },
+        {
+          "rotulo": "Temperatura Máxima de Operação Contínua",
+          "valor": "~1200°C"
+        },
+        {
+          "rotulo": "Apresentação",
+          "valor": "Bobinas / Carretéis industriais"
+        }
+      ],
+      "destaques": [
+        {
+          "rotulo": "Composição Química",
+          "valor": "80% Níquel (Ni) / 20% Cromo (Cr)"
+        },
+        {
+          "rotulo": "Diâmetros Comuns",
+          "valor": "2.052mm (AWG 12), 2.500mm ou 2.600mm"
+        },
+        {
+          "rotulo": "Temperatura Máxima de Operação Contínua",
+          "valor": "~1200°C"
+        }
+      ],
+      "marcasReferencia": [],
+      "modelosReferencia": [],
+      "opcoes": [
+        {
+          "nome": "Diâmetro",
+          "valores": [
+            "2.052mm (AWG 12)",
+            "2.500mm",
+            "2.600mm"
+          ]
+        }
+      ],
+      "facetas": {
+        "aplicacao": [
+          "Fabricação e reparo de resistências"
+        ],
+        "corrente": [],
+        "temperatura": [
+          "~1200 °C"
+        ],
+        "material": [
+          "Níquel-Cromo (NiCr 80/20)"
+        ],
+        "sinal": []
+      },
+      "aplicacao": "Matéria-prima indispensável para a montagem de novas mantas resistivas cerâmicas ou reparo de resistências rompidas no campo.",
+      "nomeInternacional": "Nichrome Resistance Wire 80/20 Alloy",
+      "ncm": "7505.22.00",
+      "imagens": [
+        {
+          "src": "assets/images/produtos/suprimentos-gerais/020-fio-de-niquel-cromo-liga-nicr-80-20/01.webp",
+          "thumb": "assets/images/produtos/suprimentos-gerais/020-fio-de-niquel-cromo-liga-nicr-80-20/01-600.webp",
+          "largura": 1080,
+          "altura": 1080,
+          "fundo": "#f3f3f3",
+          "alt": "Fio de Níquel-Cromo (Liga NiCr 80/20) — fotografia oficial",
+          "origem": "https://hotworkbrasil.com.br/wp-content/uploads/2026/05/22.png"
+        }
+      ],
+      "origem": "https://hotworkbrasil.com.br/produtos/suprimentos-gerais/",
+      "ordem": 15,
+      "comercial": {
+        "modelo": "venda",
+        "preco": 1150.0,
+        "moeda": "BRL",
+        "precoIlustrativo": true,
+        "disponibilidade": null,
+        "estoque": null
+      },
+      "notas": []
+    },
+    {
+      "id": "suprimentos-gerais-010-papel-grafico-sanfonado-e-fita-de-impressao-6-cores",
+      "codigo": "010",
+      "slug": "papel-grafico-sanfonado-e-fita-de-impressao-6-cores",
+      "nome": "Papel Gráfico Sanfonado e Fita de Impressão (6 Cores)",
+      "tituloOriginal": "Papel Gráfico Sanfonado e Fita de Impressão (6 Cores) - ID: 010",
+      "categoria": {
+        "slug": "suprimentos-gerais",
+        "nome": "Suprimentos Gerais"
+      },
+      "tipo": "Consumíveis para registrador",
+      "resumo": "Conjunto de consumíveis originais ou compatíveis para registradores de temperatura eletromecânicos.",
+      "descricao": "Conjunto de consumíveis originais ou compatíveis para registradores de temperatura eletromecânicos. A Carta Gráfica é um papel térmico e mecanicamente resistente, dobrado em sanfona (Z-fold), pré-impresso com a escala de temperatura linearizada para Termopar Tipo K. A Fita Cassete de Impressão possui 6 almofadas de tintas de cores distintas, permitindo que a cabeça de impressão matriz pontilhe até 6 curvas de aquecimento diferentes (ex: Zona 1 = Vermelho, Zona 2 = Azul) sobrepondo-se no mesmo gráfico de forma legível.",
+      "especificacoes": [
+        {
+          "rotulo": "Largura do Papel Gráfico",
+          "valor": "100mm (ex: Modelo B9565AW, DL-5000-B) ou 200mm (ex: B9573AN)"
+        },
+        {
+          "rotulo": "Tipo de Dobra",
+          "valor": "Sanfonada (Z-Fold) para leitura contínua em prancheta"
+        },
+        {
+          "rotulo": "Fita Cassete",
+          "valor": "Matriz de 6 cores padrão industrial (ex: Modelo B9906JA)"
+        },
+        {
+          "rotulo": "Compatibilidade Frequente",
+          "valor": "Registradores Yokogawa série µR (Micro-R), Fuji Electric"
+        }
+      ],
+      "destaques": [
+        {
+          "rotulo": "Largura do Papel Gráfico",
+          "valor": "100mm (ex: Modelo B9565AW, DL-5000-B) ou 200mm (ex: B9573AN)"
+        },
+        {
+          "rotulo": "Tipo de Dobra",
+          "valor": "Sanfonada (Z-Fold) para leitura contínua em prancheta"
+        },
+        {
+          "rotulo": "Fita Cassete",
+          "valor": "Matriz de 6 cores padrão industrial (ex: Modelo B9906JA)"
+        }
+      ],
+      "marcasReferencia": [
+        "Yokogawa",
+        "Fuji Electric"
+      ],
+      "modelosReferencia": [
+        "B9565AW",
+        "DL-5000-B",
+        "B9573AN",
+        "B9906JA"
+      ],
+      "opcoes": [
+        {
+          "nome": "Largura do papel gráfico",
+          "valores": [
+            "100mm",
+            "200mm"
+          ]
+        }
+      ],
+      "facetas": {
+        "aplicacao": [
+          "Medição e registro de temperatura"
+        ],
+        "corrente": [],
+        "temperatura": [],
+        "material": [],
+        "sinal": [
+          "Termopar Tipo K"
+        ]
+      },
+      "aplicacao": "Suprimento essencial para a geração física in-loco do gráfico de comportamento térmico da solda, garantindo que a máquina imprima o relatório.",
+      "nomeInternacional": "Z-Fold Chart Paper (100mm/200mm) and 6-Color Ribbon Cassette",
+      "ncm": "4823.40.00",
+      "imagens": [
+        {
+          "src": "assets/images/produtos/suprimentos-gerais/010-papel-grafico-sanfonado-e-fita-de-impres/01.webp",
+          "thumb": "assets/images/produtos/suprimentos-gerais/010-papel-grafico-sanfonado-e-fita-de-impres/01-600.webp",
+          "largura": 1080,
+          "altura": 1080,
+          "fundo": "#c0bfbf",
+          "alt": "Papel Gráfico Sanfonado e Fita de Impressão (6 Cores) — fotografia oficial 1 de 3",
+          "origem": "https://hotworkbrasil.com.br/wp-content/uploads/2026/05/33.png"
+        },
+        {
+          "src": "assets/images/produtos/suprimentos-gerais/010-papel-grafico-sanfonado-e-fita-de-impres/02.webp",
+          "thumb": "assets/images/produtos/suprimentos-gerais/010-papel-grafico-sanfonado-e-fita-de-impres/02-600.webp",
+          "largura": 1080,
+          "altura": 1080,
+          "fundo": "#ecebeb",
+          "alt": "Papel Gráfico Sanfonado e Fita de Impressão (6 Cores) — fotografia oficial 2 de 3",
+          "origem": "https://hotworkbrasil.com.br/wp-content/uploads/2026/05/35.png"
+        },
+        {
+          "src": "assets/images/produtos/suprimentos-gerais/010-papel-grafico-sanfonado-e-fita-de-impres/03.webp",
+          "thumb": "assets/images/produtos/suprimentos-gerais/010-papel-grafico-sanfonado-e-fita-de-impres/03-600.webp",
+          "largura": 1080,
+          "altura": 1080,
+          "fundo": "#eceaeb",
+          "alt": "Papel Gráfico Sanfonado e Fita de Impressão (6 Cores) — fotografia oficial 3 de 3",
+          "origem": "https://hotworkbrasil.com.br/wp-content/uploads/2026/05/34.png"
+        }
+      ],
+      "origem": "https://hotworkbrasil.com.br/produtos/suprimentos-gerais/",
+      "ordem": 16,
+      "comercial": {
+        "modelo": "venda",
+        "preco": 168.0,
+        "moeda": "BRL",
+        "precoIlustrativo": true,
+        "disponibilidade": null,
+        "estoque": null
+      },
+      "notas": [
+        "Código \"ID: 010\" duplicado: o mesmo código é usado pelo Disjuntor Caixa Moldada Tripolar WEG (Elétrica)."
+      ]
+    },
+    {
+      "id": "suprimentos-gerais-016-micanga-ceramica-de-corpo-principal",
+      "codigo": "016",
+      "slug": "micanga-ceramica-de-corpo-principal",
+      "nome": "Miçanga Cerâmica de Corpo Principal",
+      "tituloOriginal": "Miçanga Cerâmica de Corpo Principal - ID: 016",
+      "categoria": {
+        "slug": "suprimentos-gerais",
+        "nome": "Suprimentos Gerais"
+      },
+      "tipo": "Miçangas cerâmicas",
+      "resumo": "Elemento cerâmico primário (Miçanga de Corpo) utilizado na montagem da matriz das resistências flexíveis (FCP).",
+      "descricao": "Elemento cerâmico primário (Miçanga de Corpo) utilizado na montagem da matriz das resistências flexíveis (FCP). Produzida através de prensagem a seco de alta precisão e sinterizada em fornos a temperaturas extremas (até 1650°C). Fabricada em óxido de alumínio de alta pureza (95% Al2O3 - Alumina Rosa), esta miçanga proporciona excepcional resistência a choques térmicos, proteção dielétrica impecável sob fogo e transferência máxima de calor irradiante para a peça.",
+      "especificacoes": [
+        {
+          "rotulo": "Composição",
+          "valor": "Cerâmica de Alta Alumina (95% Al2O3)"
+        },
+        {
+          "rotulo": "Processo de Cura",
+          "valor": "Sinterização até 1650°C"
+        },
+        {
+          "rotulo": "Geometria",
+          "valor": "Corpo principal maciço de intertravamento (Fêmea/Macho oculto)"
+        },
+        {
+          "rotulo": "Temperatura Máxima de Operação da Resistência Montada",
+          "valor": "1050°C"
+        },
+        {
+          "rotulo": "Part Number (Referência)",
+          "valor": "CMBB"
+        }
+      ],
+      "destaques": [
+        {
+          "rotulo": "Composição",
+          "valor": "Cerâmica de Alta Alumina (95% Al2O3)"
+        },
+        {
+          "rotulo": "Geometria",
+          "valor": "Corpo principal maciço de intertravamento (Fêmea/Macho oculto)"
+        },
+        {
+          "rotulo": "Part Number (Referência)",
+          "valor": "CMBB"
+        }
+      ],
+      "marcasReferencia": [],
+      "modelosReferencia": [
+        "CMBB"
+      ],
+      "opcoes": [],
+      "facetas": {
+        "aplicacao": [
+          "Fabricação e reparo de resistências"
+        ],
+        "corrente": [],
+        "temperatura": [
+          "1050 °C"
+        ],
+        "material": [
+          "Cerâmica de alta alumina"
+        ],
+        "sinal": []
+      },
+      "aplicacao": "Bloco construtivo primário para montar o corpo dissipador (a malha) das resistências elétricas flexíveis de PWHT.",
+      "nomeInternacional": "Alumina Ceramic Main Body Bead (95% Al2O3)",
+      "ncm": "8516.90.00",
+      "imagens": [
+        {
+          "src": "assets/images/produtos/suprimentos-gerais/016-micanga-ceramica-de-corpo-principal/01.webp",
+          "thumb": "assets/images/produtos/suprimentos-gerais/016-micanga-ceramica-de-corpo-principal/01-600.webp",
+          "largura": 1080,
+          "altura": 1080,
+          "fundo": "#e0dedf",
+          "alt": "Miçanga Cerâmica de Corpo Principal — fotografia oficial",
+          "origem": "https://hotworkbrasil.com.br/wp-content/uploads/2026/05/18.png"
+        }
+      ],
+      "origem": "https://hotworkbrasil.com.br/produtos/suprimentos-gerais/",
+      "ordem": 17,
+      "comercial": {
+        "modelo": "venda",
+        "preco": 3.9,
+        "moeda": "BRL",
+        "precoIlustrativo": true,
+        "disponibilidade": null,
+        "estoque": null
+      },
+      "notas": []
+    },
+    {
+      "id": "suprimentos-gerais-017-micanga-ceramica-principal-com-furo",
+      "codigo": "017",
+      "slug": "micanga-ceramica-principal-com-furo",
+      "nome": "Miçanga Cerâmica Principal com Furo",
+      "tituloOriginal": "Miçanga Cerâmica Principal com Furo - ID: 017",
+      "categoria": {
+        "slug": "suprimentos-gerais",
+        "nome": "Suprimentos Gerais"
+      },
+      "tipo": "Miçangas cerâmicas",
+      "resumo": "Variação da miçanga de corpo principal, incorporando orifícios (furos) expostos passantes.",
+      "descricao": "Variação da miçanga de corpo principal, incorporando orifícios (furos) expostos passantes. Fabricada rigorosamente com a mesma Alumina de alto grau (95% Al2O3) e sinterizada a 1650°C, garantindo estabilidade estrutural máxima. Este componente central atua como guia e articulador da resistência, permitindo a passagem interna, fixação ou transpassamento cruzado do fio de Níquel-Cromo (NiCr) durante a 'tecelagem' da esteira cerâmica.",
+      "especificacoes": [
+        {
+          "rotulo": "Composição",
+          "valor": "Cerâmica de Alta Alumina (95% Al2O3)"
+        },
+        {
+          "rotulo": "Características Físicas",
+          "valor": "Rígida, cor rosa característica, com furos de passagem"
+        },
+        {
+          "rotulo": "Resistência Térmica",
+          "valor": "Altíssima condução de calor com isolamento elétrico total"
+        },
+        {
+          "rotulo": "Part Number (Referência)",
+          "valor": "CMBBH"
+        }
+      ],
+      "destaques": [
+        {
+          "rotulo": "Composição",
+          "valor": "Cerâmica de Alta Alumina (95% Al2O3)"
+        },
+        {
+          "rotulo": "Características Físicas",
+          "valor": "Rígida, cor rosa característica, com furos de passagem"
+        },
+        {
+          "rotulo": "Part Number (Referência)",
+          "valor": "CMBBH"
+        }
+      ],
+      "marcasReferencia": [],
+      "modelosReferencia": [
+        "CMBBH"
+      ],
+      "opcoes": [],
+      "facetas": {
+        "aplicacao": [
+          "Fabricação e reparo de resistências"
+        ],
+        "corrente": [],
+        "temperatura": [],
+        "material": [
+          "Cerâmica de alta alumina"
+        ],
+        "sinal": []
+      },
+      "aplicacao": "Componente central de montagem, utilizado para guiar, cruzar e dissipar o calor do fio NiCr dentro da esteira flexível.",
+      "nomeInternacional": "Alumina Ceramic Main Body Bead With Hole",
+      "ncm": "8516.90.00",
+      "imagens": [
+        {
+          "src": "assets/images/produtos/suprimentos-gerais/017-micanga-ceramica-principal-com-furo/01.webp",
+          "thumb": "assets/images/produtos/suprimentos-gerais/017-micanga-ceramica-principal-com-furo/01-600.webp",
+          "largura": 1080,
+          "altura": 1080,
+          "fundo": "#e7e5e6",
+          "alt": "Miçanga Cerâmica Principal com Furo — fotografia oficial",
+          "origem": "https://hotworkbrasil.com.br/wp-content/uploads/2026/05/19.png"
+        }
+      ],
+      "origem": "https://hotworkbrasil.com.br/produtos/suprimentos-gerais/",
+      "ordem": 18,
+      "comercial": {
+        "modelo": "venda",
+        "preco": 4.4,
+        "moeda": "BRL",
+        "precoIlustrativo": true,
+        "disponibilidade": null,
+        "estoque": null
+      },
+      "notas": []
+    },
+    {
+      "id": "suprimentos-gerais-018-micanga-ceramica-de-extremidade",
+      "codigo": "018",
+      "slug": "micanga-ceramica-de-extremidade",
+      "nome": "Miçanga Cerâmica de Extremidade",
+      "tituloOriginal": "Miçanga Cerâmica de Extremidade - ID: 018",
+      "categoria": {
+        "slug": "suprimentos-gerais",
+        "nome": "Suprimentos Gerais"
+      },
+      "tipo": "Miçangas cerâmicas",
+      "resumo": "Miçanga cerâmica de terminação (Extremidade Fêmea/Macho). Peça fundamental para garantir o acabamento lateral e o fechamento do circuito interno do fio.",
+      "descricao": "Miçanga cerâmica de terminação (Extremidade Fêmea/Macho). Peça fundamental para garantir o acabamento lateral e o fechamento do circuito interno do fio. Assim como o corpo principal, sua construção em 95% Alumina (sinterizada a 1650°C) confere superior resistência ao calor. O design em formato de 'tampa' permite que a esteira cerâmica se dobre e articule perfeitamente sem que o fio interno fique exposto a curtos-circuitos contra a tubulação aterrada.",
+      "especificacoes": [
+        {
+          "rotulo": "Composição",
+          "valor": "Cerâmica de Alta Alumina (95% Al2O3)"
+        },
+        {
+          "rotulo": "Geometria de Fechamento",
+          "valor": "Extremidades de intertravamento contínuo"
+        },
+        {
+          "rotulo": "Desempenho",
+          "valor": "Excelente condutividade térmica aliada à segurança elétrica"
+        },
+        {
+          "rotulo": "Part Number (Referência)",
+          "valor": "CMEB"
+        }
+      ],
+      "destaques": [
+        {
+          "rotulo": "Composição",
+          "valor": "Cerâmica de Alta Alumina (95% Al2O3)"
+        },
+        {
+          "rotulo": "Geometria de Fechamento",
+          "valor": "Extremidades de intertravamento contínuo"
+        },
+        {
+          "rotulo": "Part Number (Referência)",
+          "valor": "CMEB"
+        }
+      ],
+      "marcasReferencia": [],
+      "modelosReferencia": [
+        "CMEB"
+      ],
+      "opcoes": [],
+      "facetas": {
+        "aplicacao": [
+          "Fabricação e reparo de resistências"
+        ],
+        "corrente": [],
+        "temperatura": [],
+        "material": [
+          "Cerâmica de alta alumina"
+        ],
+        "sinal": []
+      },
+      "aplicacao": "Intertravamento lateral seguro das bordas articuladas nas resistências elétricas flexíveis (esteiras).",
+      "nomeInternacional": "Alumina Ceramic End Bead (Female/Male)",
+      "ncm": "8516.90.00",
+      "imagens": [
+        {
+          "src": "assets/images/produtos/suprimentos-gerais/018-micanga-ceramica-de-extremidade/01.webp",
+          "thumb": "assets/images/produtos/suprimentos-gerais/018-micanga-ceramica-de-extremidade/01-600.webp",
+          "largura": 1080,
+          "altura": 1080,
+          "fundo": "#f1eff0",
+          "alt": "Miçanga Cerâmica de Extremidade — fotografia oficial",
+          "origem": "https://hotworkbrasil.com.br/wp-content/uploads/2026/05/20.png"
+        }
+      ],
+      "origem": "https://hotworkbrasil.com.br/produtos/suprimentos-gerais/",
+      "ordem": 19,
+      "comercial": {
+        "modelo": "venda",
+        "preco": 3.6,
+        "moeda": "BRL",
+        "precoIlustrativo": true,
+        "disponibilidade": null,
+        "estoque": null
+      },
+      "notas": []
+    },
+    {
+      "id": "suprimentos-gerais-019-micanga-ceramica-longa-para-rabicho",
+      "codigo": "019",
+      "slug": "micanga-ceramica-longa-para-rabicho",
+      "nome": "Miçanga Cerâmica Longa para Rabicho",
+      "tituloOriginal": "Miçanga Cerâmica Longa para Rabicho - ID: 019",
+      "categoria": {
+        "slug": "suprimentos-gerais",
+        "nome": "Suprimentos Gerais"
+      },
+      "tipo": "Miçangas cerâmicas",
+      "resumo": "Miçanga de geometria longa e lisa (Tail Bead) desenvolvida estritamente para eficiência térmica e elétrica nas pontas (saídas) da resistência.",
+      "descricao": "Miçanga de geometria longa e lisa (Tail Bead) desenvolvida estritamente para eficiência térmica e elétrica nas pontas (saídas) da resistência. Atua como o pescoço de isolamento que conduz a junção do fio quente (NiCr) para o cabo frio (Cold Tail). Fabricada em cerâmica 95% Al2O3 sinterizada a 1650°C, possui propriedades isolantes notáveis que evitam a perda de calor pelos cabos e protegem contra falhas de arco elétrico na ligação do Camlock.",
+      "especificacoes": [
+        {
+          "rotulo": "Composição",
+          "valor": "Cerâmica de Alta Alumina (95% Al2O3)"
+        },
+        {
+          "rotulo": "Geometria",
+          "valor": "Longa/Tubular com encaixe em uma das pontas"
+        },
+        {
+          "rotulo": "Vida Útil",
+          "valor": "Alta durabilidade contra vibração e ciclagem térmica constante"
+        },
+        {
+          "rotulo": "Part Number (Referência)",
+          "valor": "CTBD"
+        }
+      ],
+      "destaques": [
+        {
+          "rotulo": "Composição",
+          "valor": "Cerâmica de Alta Alumina (95% Al2O3)"
+        },
+        {
+          "rotulo": "Geometria",
+          "valor": "Longa/Tubular com encaixe em uma das pontas"
+        },
+        {
+          "rotulo": "Part Number (Referência)",
+          "valor": "CTBD"
+        }
+      ],
+      "marcasReferencia": [],
+      "modelosReferencia": [
+        "CTBD"
+      ],
+      "opcoes": [],
+      "facetas": {
+        "aplicacao": [
+          "Fabricação e reparo de resistências"
+        ],
+        "corrente": [],
+        "temperatura": [],
+        "material": [
+          "Cerâmica de alta alumina"
+        ],
+        "sinal": []
+      },
+      "aplicacao": "Isolamento primário dos rabichos (saídas de potência fêmea 60A) das resistências elétricas, protegendo o cabo frio flexível.",
+      "nomeInternacional": "Alumina Ceramic Tail Bead for Cold Tail Insulation",
+      "ncm": "8516.90.00",
+      "imagens": [
+        {
+          "src": "assets/images/produtos/suprimentos-gerais/019-micanga-ceramica-longa-para-rabicho/01.webp",
+          "thumb": "assets/images/produtos/suprimentos-gerais/019-micanga-ceramica-longa-para-rabicho/01-600.webp",
+          "largura": 1080,
+          "altura": 1080,
+          "fundo": "#f1eff0",
+          "alt": "Miçanga Cerâmica Longa para Rabicho — fotografia oficial",
+          "origem": "https://hotworkbrasil.com.br/wp-content/uploads/2026/05/21.png"
+        }
+      ],
+      "origem": "https://hotworkbrasil.com.br/produtos/suprimentos-gerais/",
+      "ordem": 20,
+      "comercial": {
+        "modelo": "venda",
+        "preco": 5.2,
+        "moeda": "BRL",
+        "precoIlustrativo": true,
+        "disponibilidade": null,
+        "estoque": null
+      },
+      "notas": []
+    },
+    {
+      "id": "suprimentos-gerais-006-conector-de-engate-rapido-60a-pino-teflon-conector-macho-fem",
+      "codigo": "006",
+      "slug": "conector-de-engate-rapido-60a-pino-teflon-conector-macho-fem",
+      "nome": "Conector de Engate Rápido 60A (Pino Teflon) Conector Macho/Femea 60A + capa + parafuso + pino",
+      "tituloOriginal": "Conector de Engate Rápido 60A (Pino Teflon) Conector Macho/Femea 60A + capa + parafuso + pino - ID: 006",
+      "categoria": {
+        "slug": "suprimentos-gerais",
+        "nome": "Suprimentos Gerais"
+      },
+      "tipo": "Conectores",
+      "resumo": "Conector unipolar tipo Camlock projetado para engate rápido e seguro em áreas de solda.",
+      "descricao": "Conector unipolar tipo Camlock projetado para engate rápido e seguro em áreas de solda. Possui corpo interno usinado em liga de latão de alta condutividade. O travamento mecânico do cabo é feito por parafusos Allen. Conta com pino guia usinado em Teflon (PTFE) que resiste a altas temperaturas e evita o curto-circuito na carcaça. Isolação externa rígida em Celeron ou Baquelite.",
+      "especificacoes": [
+        {
+          "rotulo": "Capacidade de Corrente",
+          "valor": "60 Amperes contínuos"
+        },
+        {
+          "rotulo": "Material do Contato",
+          "valor": "Latão Usinado"
+        },
+        {
+          "rotulo": "Pino Guia",
+          "valor": "Teflon (PTFE)"
+        },
+        {
+          "rotulo": "Isolamento Externo",
+          "valor": "Celeron (Alta resistência mecânica e térmica)"
+        },
+        {
+          "rotulo": "Padrão de Bitola",
+          "valor": "1/2\" ou 7/8\""
+        }
+      ],
+      "destaques": [
+        {
+          "rotulo": "Capacidade de Corrente",
+          "valor": "60 Amperes contínuos"
+        },
+        {
+          "rotulo": "Material do Contato",
+          "valor": "Latão Usinado"
+        },
+        {
+          "rotulo": "Pino Guia",
+          "valor": "Teflon (PTFE)"
+        }
+      ],
+      "marcasReferencia": [],
+      "modelosReferencia": [],
+      "opcoes": [
+        {
+          "nome": "Padrão de bitola",
+          "valores": [
+            "1/2\"",
+            "7/8\""
+          ]
+        }
+      ],
+      "facetas": {
+        "aplicacao": [
+          "Interligação de resistências"
+        ],
+        "corrente": [
+          "60 A"
+        ],
+        "temperatura": [],
+        "material": [
+          "Latão"
+        ],
+        "sinal": []
+      },
+      "aplicacao": "Fechamento de circuito e emendas rápidas e seguras dos rabichos das resistências elétricas flexíveis.",
+      "nomeInternacional": "Brass Camlock Quick Connector 60A with Teflon Pin",
+      "ncm": "8536.90.90",
+      "imagens": [
+        {
+          "src": "assets/images/produtos/suprimentos-gerais/006-conector-de-engate-rapido-60a-pino-teflo/01.webp",
+          "thumb": "assets/images/produtos/suprimentos-gerais/006-conector-de-engate-rapido-60a-pino-teflo/01-600.webp",
+          "largura": 1080,
+          "altura": 1080,
+          "fundo": "#ecebeb",
+          "alt": "Conector de Engate Rápido 60A (Pino Teflon) Conector Macho/Femea 60A + capa + parafuso + pino — fotografia oficial",
+          "origem": "https://hotworkbrasil.com.br/wp-content/uploads/2026/05/7.png"
+        }
+      ],
+      "origem": "https://hotworkbrasil.com.br/produtos/suprimentos-gerais/",
+      "ordem": 21,
+      "comercial": {
+        "modelo": "venda",
+        "preco": 118.0,
+        "moeda": "BRL",
+        "precoIlustrativo": true,
+        "disponibilidade": null,
+        "estoque": null
+      },
+      "notas": [
+        "Atributos publicados como parágrafo com marcadores (•), não como lista; grafia \"Femea\" preservada conforme o título original."
+      ]
+    },
+    {
+      "id": "suprimentos-gerais-011-maquina-de-arquear-manual-catraca",
+      "codigo": "011",
+      "slug": "maquina-de-arquear-manual-catraca",
+      "nome": "Máquina de Arquear Manual (Catraca)",
+      "tituloOriginal": "Máquina de Arquear Manual (Catraca) - ID: 011",
+      "categoria": {
+        "slug": "suprimentos-gerais",
+        "nome": "Suprimentos Gerais"
+      },
+      "tipo": "Ferramentas",
+      "resumo": "Ferramenta tensionador mecânico de alta alavancagem para fitas de aço.",
+      "descricao": "Ferramenta tensionador mecânico de alta alavancagem para fitas de aço. Equipada com sistema de catraca blindada para garantir tração máxima sem esforço excessivo do operador. Conta com guilhotina (faca) de corte integrada, fabricada em aço cromo-vanádio tratado termicamente para maior durabilidade. Corpo base forjado.",
+      "especificacoes": [
+        {
+          "rotulo": "Modo de Operação",
+          "valor": "Manual (Esticar e Cortar)"
+        },
+        {
+          "rotulo": "Compatibilidade de Fita",
+          "valor": "Aço Carbono, Galvanizado ou Inox"
+        },
+        {
+          "rotulo": "Medidas Suportadas",
+          "valor": "Larguras de 1/2\" (12.7mm) e 5/8\" (16mm)"
+        },
+        {
+          "rotulo": "Espessura Máxima da Fita",
+          "valor": "Até 0.8mm"
+        }
+      ],
+      "destaques": [
+        {
+          "rotulo": "Modo de Operação",
+          "valor": "Manual (Esticar e Cortar)"
+        },
+        {
+          "rotulo": "Compatibilidade de Fita",
+          "valor": "Aço Carbono, Galvanizado ou Inox"
+        },
+        {
+          "rotulo": "Medidas Suportadas",
+          "valor": "Larguras de 1/2\" (12.7mm) e 5/8\" (16mm)"
+        }
+      ],
+      "marcasReferencia": [],
+      "modelosReferencia": [],
+      "opcoes": [],
+      "facetas": {
+        "aplicacao": [
+          "Fixação e montagem em campo"
+        ],
+        "corrente": [],
+        "temperatura": [],
+        "material": [],
+        "sinal": []
+      },
+      "aplicacao": "Ferramenta indispensável para esticar fortemente a fita metálica ao redor da peça, fixando o isolamento térmico e as resistências.",
+      "nomeInternacional": "Heavy Duty Manual Ratchet Steel Strapping Tensioner Tool",
+      "ncm": "8205.59.00",
+      "imagens": [
+        {
+          "src": "assets/images/produtos/suprimentos-gerais/011-maquina-de-arquear-manual-catraca/01.webp",
+          "thumb": "assets/images/produtos/suprimentos-gerais/011-maquina-de-arquear-manual-catraca/01-600.webp",
+          "largura": 1080,
+          "altura": 1080,
+          "fundo": "#e5e5e5",
+          "alt": "Máquina de Arquear Manual (Catraca) — fotografia oficial",
+          "origem": "https://hotworkbrasil.com.br/wp-content/uploads/2026/05/13.png"
+        }
+      ],
+      "origem": "https://hotworkbrasil.com.br/produtos/suprimentos-gerais/",
+      "ordem": 22,
+      "comercial": {
+        "modelo": "venda",
+        "preco": 529.0,
+        "moeda": "BRL",
+        "precoIlustrativo": true,
+        "disponibilidade": null,
+        "estoque": null
+      },
+      "notas": []
+    },
+    {
+      "id": "suprimentos-gerais-025-roda-de-poliuretano-moldado-carga-pesada",
+      "codigo": "025",
+      "slug": "roda-de-poliuretano-moldado-carga-pesada",
+      "nome": "Roda de Poliuretano Moldado (Carga Pesada)",
+      "tituloOriginal": "Roda de Poliuretano Moldado (Carga Pesada) - ID: 025",
+      "categoria": {
+        "slug": "suprimentos-gerais",
+        "nome": "Suprimentos Gerais"
+      },
+      "tipo": "Rodas e rodízios",
+      "resumo": "Rodízio industrial de ultra capacidade para equipamentos pesados. Consiste em um núcleo maciço em ferro fundido revestido por uma banda de rodagem espessa de Poliuretano (PU) moldado a quente.",
+      "descricao": "Rodízio industrial de ultra capacidade para equipamentos pesados. Consiste em um núcleo maciço em ferro fundido revestido por uma banda de rodagem espessa de Poliuretano (PU) moldado a quente. Oferece dupla rolagem de precisão no cubo (rolamentos de esferas blindados). A banda de PU protege o piso epóxi da fábrica, não faz barulho e resiste a óleos, graxas e solventes.",
+      "especificacoes": [
+        {
+          "rotulo": "Capacidade de Carga",
+          "valor": "Mínimo 700 kg por roda individual"
+        },
+        {
+          "rotulo": "Material da Roda",
+          "valor": "Núcleo Ferro Fundido + Banda Poliuretano"
+        },
+        {
+          "rotulo": "Suporte/Garfo",
+          "valor": "Aço galvanizado soldado de alta espessura"
+        },
+        {
+          "rotulo": "Mancal",
+          "valor": "Duplo Rolamento de Esferas"
+        },
+        {
+          "rotulo": "Tipos Disponíveis",
+          "valor": "Giratória (com/sem freio) e Fixa"
+        }
+      ],
+      "destaques": [
+        {
+          "rotulo": "Capacidade de Carga",
+          "valor": "Mínimo 700 kg por roda individual"
+        },
+        {
+          "rotulo": "Material da Roda",
+          "valor": "Núcleo Ferro Fundido + Banda Poliuretano"
+        },
+        {
+          "rotulo": "Suporte/Garfo",
+          "valor": "Aço galvanizado soldado de alta espessura"
+        }
+      ],
+      "marcasReferencia": [],
+      "modelosReferencia": [],
+      "opcoes": [
+        {
+          "nome": "Tipo",
+          "valores": [
+            "Giratória com freio",
+            "Giratória sem freio",
+            "Fixa"
+          ]
+        }
+      ],
+      "facetas": {
+        "aplicacao": [
+          "Montagem de painéis e quadros"
+        ],
+        "corrente": [],
+        "temperatura": [],
+        "material": [
+          "Poliuretano",
+          "Ferro fundido"
+        ],
+        "sinal": []
+      },
+      "aplicacao": "Instalada na base (chassi) dos painéis de 100kVA+ para permitir sua movimentação segura pelas oficinas e canteiros.",
+      "nomeInternacional": "Heavy Duty Cast Iron/Polyurethane Molded Castor Wheel",
+      "ncm": "8302.20.00",
+      "imagens": [
+        {
+          "src": "assets/images/produtos/suprimentos-gerais/025-roda-de-poliuretano-moldado-carga-pesada/01.webp",
+          "thumb": "assets/images/produtos/suprimentos-gerais/025-roda-de-poliuretano-moldado-carga-pesada/01-600.webp",
+          "largura": 1080,
+          "altura": 1080,
+          "fundo": "#dedede",
+          "alt": "Roda de Poliuretano Moldado (Carga Pesada) — fotografia oficial",
+          "origem": "https://hotworkbrasil.com.br/wp-content/uploads/2026/05/28.png"
+        }
+      ],
+      "origem": "https://hotworkbrasil.com.br/produtos/suprimentos-gerais/",
+      "ordem": 23,
+      "comercial": {
+        "modelo": "venda",
+        "preco": 364.0,
+        "moeda": "BRL",
+        "precoIlustrativo": true,
+        "disponibilidade": null,
+        "estoque": null
+      },
+      "notas": []
+    },
+    {
+      "id": "suprimentos-gerais-026-micro-ventilador-axial-de-exaustao",
+      "codigo": "026",
+      "slug": "micro-ventilador-axial-de-exaustao",
+      "nome": "Micro ventilador Axial de Exaustão",
+      "tituloOriginal": "Micro ventilador Axial de Exaustão - ID: 026",
+      "categoria": {
+        "slug": "suprimentos-gerais",
+        "nome": "Suprimentos Gerais"
+      },
+      "tipo": "Ventilação",
+      "resumo": "Cooler industrial axial desenhado para regime contínuo (Heavy Duty). Diferente de coolers de PC, possui carcaça robusta injetada em liga de alumínio pintado e hélice termoplástica retardante de chamas (UL94V-0).",
+      "descricao": "Cooler industrial axial desenhado para regime contínuo (Heavy Duty). Diferente de coolers de PC, possui carcaça robusta injetada em liga de alumínio pintado e hélice termoplástica retardante de chamas (UL94V-0). O sistema de giro utiliza rolamentos de esferas de precisão dupla (Ball Bearing), garantindo dezenas de milhares de horas de vida útil, mesmo aspirando poeira industrial.",
+      "especificacoes": [
+        {
+          "rotulo": "Dimensões de Corte",
+          "valor": "Padrão 150x150x50mm ou Padrão 160x100x55mm (Aprox. 4 a 6 polegadas)"
+        },
+        {
+          "rotulo": "Alimentação",
+          "valor": "127V ou 220V AC (Sem necessidade de fonte DC)"
+        },
+        {
+          "rotulo": "Fluxo de Ar (CFM)",
+          "valor": "Alta vazão volumétrica"
+        },
+        {
+          "rotulo": "Mancal",
+          "valor": "Rolamento de Esferas (Ball Bearing)"
+        }
+      ],
+      "destaques": [
+        {
+          "rotulo": "Dimensões de Corte",
+          "valor": "Padrão 150x150x50mm ou Padrão 160x100x55mm (Aprox. 4 a 6 polegadas)"
+        },
+        {
+          "rotulo": "Alimentação",
+          "valor": "127V ou 220V AC (Sem necessidade de fonte DC)"
+        },
+        {
+          "rotulo": "Fluxo de Ar (CFM)",
+          "valor": "Alta vazão volumétrica"
+        }
+      ],
+      "marcasReferencia": [],
+      "modelosReferencia": [],
+      "opcoes": [
+        {
+          "nome": "Dimensões de corte",
+          "valores": [
+            "Padrão 150x150x50mm",
+            "Padrão 160x100x55mm"
+          ]
+        },
+        {
+          "nome": "Alimentação",
+          "valores": [
+            "127V AC",
+            "220V AC"
+          ]
+        }
+      ],
+      "facetas": {
+        "aplicacao": [
+          "Montagem de painéis e quadros"
+        ],
+        "corrente": [],
+        "temperatura": [],
+        "material": [],
+        "sinal": []
+      },
+      "aplicacao": "Retirar o calor residual dissipado pelos transformadores e grandes contatores dentro do painel da máquina.",
+      "nomeInternacional": "Heavy Duty AC Axial Cooling Fan (Ball Bearing)",
+      "ncm": "8414.59.90",
+      "imagens": [
+        {
+          "src": "assets/images/produtos/suprimentos-gerais/026-micro-ventilador-axial-de-exaustao/01.webp",
+          "thumb": "assets/images/produtos/suprimentos-gerais/026-micro-ventilador-axial-de-exaustao/01-600.webp",
+          "largura": 1080,
+          "altura": 1080,
+          "fundo": "#dcdbdb",
+          "alt": "Micro ventilador Axial de Exaustão — fotografia oficial",
+          "origem": "https://hotworkbrasil.com.br/wp-content/uploads/2026/05/29.png"
+        }
+      ],
+      "origem": "https://hotworkbrasil.com.br/produtos/suprimentos-gerais/",
+      "ordem": 24,
+      "comercial": {
+        "modelo": "venda",
+        "preco": 219.0,
+        "moeda": "BRL",
+        "precoIlustrativo": true,
+        "disponibilidade": null,
+        "estoque": null
+      },
+      "notas": []
+    },
+    {
+      "id": "instrumentacao-controle-001-controlador-de-processos-pid-contemp-c514-c504-ctm45",
+      "codigo": "001",
+      "slug": "controlador-de-processos-pid-contemp-c514-c504-ctm45",
+      "nome": "Controlador de Processos PID (Contemp C514 / C504 / CTM45)",
+      "tituloOriginal": "Controlador de Processos PID (Contemp C514 / C504 / CTM45) - ID: 001",
+      "categoria": {
+        "slug": "instrumentacao-controle",
+        "nome": "Instrumentação e Controle"
+      },
+      "tipo": "Controladores",
+      "resumo": "Controlador Digital de Processos da família Contemp (modelos C514, C504 e CTM45), equipamento microprocessado de alta precisão projetado para o rigor do Tratamento Térmico Localizado (PWHT).",
+      "descricao": "Controlador Digital de Processos da família Contemp (modelos C514, C504 e CTM45), equipamento microprocessado de alta precisão projetado para o rigor do Tratamento Térmico Localizado (PWHT). Utiliza algoritmo PID avançado com função de Auto-Tuning (Sintonia Automática) adaptativo, garantindo que a rampa de aquecimento e o patamar térmico sejam mantidos sem 'overshoot' (sobreposição de temperatura) na peça. Possui entrada universal programável e saída de controle em pulso de tensão (PWM) para acionamento ultrarrápido de relés de estado sólido (SSR) ou contatores convencionais. O painel frontal (frontal IP65) conta com duplo display de LED de alta visibilidade, indicando simultaneamente a Variável de Processo (PV - temperatura real lida pelo termopar) e o Setpoint (SV - temperatura alvo).",
+      "especificacoes": [
+        {
+          "rotulo": "Modelos de Referência",
+          "valor": "Contemp C514, C504 ou CTM45"
+        },
+        {
+          "rotulo": "Entrada de Sinal (Input)",
+          "valor": "Termopar Tipo K (Cromel-Alumel), precisão de ±0,25% do fim de escala"
+        },
+        {
+          "rotulo": "Modo de Controle",
+          "valor": "PID com Auto-Tuning, Soft-Start e modo Manual/Automático"
+        },
+        {
+          "rotulo": "Saída de Controle Principal",
+          "valor": "Pulso de tensão (SSR - Estado Sólido) ou Relé SPST"
+        },
+        {
+          "rotulo": "Gabinete/Dimensões",
+          "valor": "Formato DIN padrão industrial (ex: 48x48x70mm para a série 500)"
+        },
+        {
+          "rotulo": "Alimentação Elétrica",
+          "valor": "85~265 VAC (Bivolt Automático) / 50-60Hz"
+        }
+      ],
+      "destaques": [
+        {
+          "rotulo": "Modelos de Referência",
+          "valor": "Contemp C514, C504 ou CTM45"
+        },
+        {
+          "rotulo": "Entrada de Sinal (Input)",
+          "valor": "Termopar Tipo K (Cromel-Alumel), precisão de ±0,25% do fim de escala"
+        },
+        {
+          "rotulo": "Modo de Controle",
+          "valor": "PID com Auto-Tuning, Soft-Start e modo Manual/Automático"
+        }
+      ],
+      "marcasReferencia": [
+        "Contemp"
+      ],
+      "modelosReferencia": [
+        "Contemp C514",
+        "Contemp C504",
+        "Contemp CTM45"
+      ],
+      "opcoes": [],
+      "facetas": {
+        "aplicacao": [
+          "Controle de processo térmico"
+        ],
+        "corrente": [],
+        "temperatura": [],
+        "material": [],
+        "sinal": [
+          "Termopar Tipo K"
+        ]
+      },
+      "aplicacao": "Cérebro do sistema: Controle autônomo, preciso e individualizado de cada zona de aquecimento (canal)",
+      "nomeInternacional": "Digital PID Temperature Controller (Contemp Series)",
+      "ncm": "9032.89.82",
+      "imagens": [
+        {
+          "src": "assets/images/produtos/instrumentacao-controle/001-controlador-de-processos-pid-contemp-c51/01.webp",
+          "thumb": "assets/images/produtos/instrumentacao-controle/001-controlador-de-processos-pid-contemp-c51/01-600.webp",
+          "largura": 1080,
+          "altura": 1080,
+          "fundo": "#e6e5e5",
+          "alt": "Controlador de Processos PID (Contemp C514 / C504 / CTM45) — fotografia oficial 1 de 2",
+          "origem": "https://hotworkbrasil.com.br/wp-content/uploads/2026/05/1.png"
+        },
+        {
+          "src": "assets/images/produtos/instrumentacao-controle/001-controlador-de-processos-pid-contemp-c51/02.webp",
+          "thumb": "assets/images/produtos/instrumentacao-controle/001-controlador-de-processos-pid-contemp-c51/02-600.webp",
+          "largura": 1080,
+          "altura": 1080,
+          "fundo": "#eceaeb",
+          "alt": "Controlador de Processos PID (Contemp C514 / C504 / CTM45) — fotografia oficial 2 de 2",
+          "origem": "https://hotworkbrasil.com.br/wp-content/uploads/2026/05/2.png"
+        }
+      ],
+      "origem": "https://hotworkbrasil.com.br/produtos/instrumentacao-controle/",
+      "ordem": 25,
+      "comercial": {
+        "modelo": "venda",
+        "preco": 892.0,
+        "moeda": "BRL",
+        "precoIlustrativo": true,
+        "disponibilidade": null,
+        "estoque": null
+      },
+      "notas": []
+    },
+    {
+      "id": "instrumentacao-controle-002-registrador-grafico",
+      "codigo": "002",
+      "slug": "registrador-grafico",
+      "nome": "Registrador Gráfico",
+      "tituloOriginal": "Registrador Gráfico - ID: 002",
+      "categoria": {
+        "slug": "instrumentacao-controle",
+        "nome": "Instrumentação e Controle"
+      },
+      "tipo": "Registradores",
+      "resumo": "Equipamento de instrumentação essencial para a aquisição de dados e rastreabilidade oficial do ciclo térmico.",
+      "descricao": "Equipamento de instrumentação essencial para a aquisição de dados e rastreabilidade oficial do ciclo térmico. Disponível em duas tecnologias distintas, conforme a preferência da inspeção de qualidade: 1) Videográfico / Paperless (Séries GX/GP), que possui tela LCD TFT, armazenamento digital em SD Card/USB e rede Ethernet para relatórios em PDF invioláveis; 2) Eletromecânico Tradicional (Série µR10000), que utiliza sistema de impressão mecânica contínua sobre papel sanfonado com fitas cassete multicor. Ambos possuem isolação galvânica robusta e entradas universais.",
+      "especificacoes": [
+        {
+          "rotulo": "Capacidade",
+          "valor": "6 ou 12 Canais de Entrada independentes p/ Termopar K"
+        },
+        {
+          "rotulo": "Tecnologia Paperless (Digital)",
+          "valor": "Tela touch, memória interna flash, proteção Burnout"
+        },
+        {
+          "rotulo": "Tecnologia com Papel (Impressão)",
+          "valor": "Registra curvas com até 6 cores simultâneas"
+        },
+        {
+          "rotulo": "Marcas de Referência",
+          "valor": "Yokogawa (µR10000, GX10/20), Fuji Electric (PH series)"
+        },
+        {
+          "rotulo": "Alimentação",
+          "valor": "100 a 240 VAC (Bivolt automático)"
+        }
+      ],
+      "destaques": [
+        {
+          "rotulo": "Capacidade",
+          "valor": "6 ou 12 Canais de Entrada independentes p/ Termopar K"
+        },
+        {
+          "rotulo": "Marcas de Referência",
+          "valor": "Yokogawa (µR10000, GX10/20), Fuji Electric (PH series)"
+        },
+        {
+          "rotulo": "Alimentação",
+          "valor": "100 a 240 VAC (Bivolt automático)"
+        }
+      ],
+      "marcasReferencia": [
+        "Yokogawa",
+        "Fuji Electric"
+      ],
+      "modelosReferencia": [
+        "Yokogawa µR10000",
+        "Yokogawa GX10/20",
+        "Fuji Electric PH series"
+      ],
+      "opcoes": [
+        {
+          "nome": "Capacidade",
+          "valores": [
+            "6 canais",
+            "12 canais"
+          ]
+        },
+        {
+          "nome": "Tecnologia",
+          "valores": [
+            "Paperless (Digital)",
+            "Com papel (Impressão)"
+          ]
+        }
+      ],
+      "facetas": {
+        "aplicacao": [
+          "Medição e registro de temperatura"
+        ],
+        "corrente": [],
+        "temperatura": [],
+        "material": [],
+        "sinal": [
+          "Termopar Tipo K"
+        ]
+      },
+      "aplicacao": "Geração de evidência física ou digital (Gráfico Tempo x Temperatura) para composição do Data-Book e aprovação do PWHT pela fiscalização da obra.",
+      "nomeInternacional": "Graphic Temperature Chart / Paperless Recorder",
+      "ncm": "9030.84.90",
+      "imagens": [
+        {
+          "src": "assets/images/produtos/instrumentacao-controle/002-registrador-grafico/01.webp",
+          "thumb": "assets/images/produtos/instrumentacao-controle/002-registrador-grafico/01-600.webp",
+          "largura": 1080,
+          "altura": 1080,
+          "fundo": "#d6d5d5",
+          "alt": "Registrador Gráfico — fotografia oficial 1 de 2",
+          "origem": "https://hotworkbrasil.com.br/wp-content/uploads/2026/05/4.png"
+        },
+        {
+          "src": "assets/images/produtos/instrumentacao-controle/002-registrador-grafico/02.webp",
+          "thumb": "assets/images/produtos/instrumentacao-controle/002-registrador-grafico/02-600.webp",
+          "largura": 1080,
+          "altura": 1080,
+          "fundo": "#959495",
+          "alt": "Registrador Gráfico — fotografia oficial 2 de 2",
+          "origem": "https://hotworkbrasil.com.br/wp-content/uploads/2026/05/3.png"
+        }
+      ],
+      "origem": "https://hotworkbrasil.com.br/produtos/instrumentacao-controle/",
+      "ordem": 26,
+      "comercial": {
+        "modelo": "venda",
+        "preco": 18450.0,
+        "moeda": "BRL",
+        "precoIlustrativo": true,
+        "disponibilidade": null,
+        "estoque": null
+      },
+      "notas": []
+    },
+    {
+      "id": "instrumentacao-controle-021-cabo-de-extensao-de-termopar-tipo-k",
+      "codigo": "021",
+      "slug": "cabo-de-extensao-de-termopar-tipo-k",
+      "nome": "Cabo de Extensão de Termopar (Tipo K)",
+      "tituloOriginal": "Cabo de Extensão de Termopar (Tipo K) - ID: 021",
+      "categoria": {
+        "slug": "instrumentacao-controle",
+        "nome": "Instrumentação e Controle"
+      },
+      "tipo": "Cabos",
+      "resumo": "Cabo de compensação/extensão blindado para transmissão do sinal de milivoltagem.",
+      "descricao": "Cabo de compensação/extensão blindado para transmissão do sinal de milivoltagem. Os condutores possuem exatamente a mesma característica termoelétrica da liga original do sensor (Liga Compensada KX - Cromel/Alumel). Isolamento primário e revestimento externo em PVC retardante de chamas. Blindagem eletrostática opcional para evitar ruídos de inversores de frequência do campo.",
+      "especificacoes": [
+        {
+          "rotulo": "Calibração",
+          "valor": "Tipo K (Cromel (+) / Alumel (-))"
+        },
+        {
+          "rotulo": "Bitola do Condutor",
+          "valor": "20 AWG ou 24 AWG"
+        },
+        {
+          "rotulo": "Isolamento",
+          "valor": "PVC / PVC (Suporta até 105°C na capa externa)"
+        },
+        {
+          "rotulo": "Padrão de Cores",
+          "valor": "Norma ANSI MC96.1 (Capa Amarela, Fio (+) Amarelo, Fio (-) Vermelho)"
+        }
+      ],
+      "destaques": [
+        {
+          "rotulo": "Calibração",
+          "valor": "Tipo K (Cromel (+) / Alumel (-))"
+        },
+        {
+          "rotulo": "Bitola do Condutor",
+          "valor": "20 AWG ou 24 AWG"
+        },
+        {
+          "rotulo": "Isolamento",
+          "valor": "PVC / PVC (Suporta até 105°C na capa externa)"
+        }
+      ],
+      "marcasReferencia": [],
+      "modelosReferencia": [],
+      "opcoes": [
+        {
+          "nome": "Bitola do condutor",
+          "valores": [
+            "20 AWG",
+            "24 AWG"
+          ]
+        }
+      ],
+      "facetas": {
+        "aplicacao": [
+          "Medição e registro de temperatura"
+        ],
+        "corrente": [],
+        "temperatura": [],
+        "material": [],
+        "sinal": [
+          "Termopar Tipo K"
+        ]
+      },
+      "aplicacao": "Leva o fraco sinal de temperatura do metal até o painel de registro, sem distorcer o valor lido.",
+      "nomeInternacional": "Thermocouple Extension Wire Type KX (PVC Insulated) AWG20/24",
+      "ncm": "8544.49.00",
+      "imagens": [
+        {
+          "src": "assets/images/produtos/instrumentacao-controle/021-cabo-de-extensao-de-termopar-tipo-k/01.webp",
+          "thumb": "assets/images/produtos/instrumentacao-controle/021-cabo-de-extensao-de-termopar-tipo-k/01-600.webp",
+          "largura": 1080,
+          "altura": 1080,
+          "fundo": "#e1e1e1",
+          "alt": "Cabo de Extensão de Termopar (Tipo K) — fotografia oficial",
+          "origem": "https://hotworkbrasil.com.br/wp-content/uploads/2026/05/23.png"
+        }
+      ],
+      "origem": "https://hotworkbrasil.com.br/produtos/instrumentacao-controle/",
+      "ordem": 27,
+      "comercial": {
+        "modelo": "venda",
+        "preco": 12.8,
+        "moeda": "BRL",
+        "precoIlustrativo": true,
+        "disponibilidade": null,
+        "estoque": null
+      },
+      "notas": []
+    },
+    {
+      "id": "instrumentacao-controle-022-fio-de-termopar-nu-com-fibra-de-vidro-800c",
+      "codigo": "022",
+      "slug": "fio-de-termopar-nu-com-fibra-de-vidro-800c",
+      "nome": "Fio de Termopar Nu com Fibra de Vidro (800°C)",
+      "tituloOriginal": "Fio de Termopar Nu com Fibra de Vidro (800°C) - ID: 022",
+      "categoria": {
+        "slug": "instrumentacao-controle",
+        "nome": "Instrumentação e Controle"
+      },
+      "tipo": "Fios",
+      "resumo": "Fio maciço termopar genuíno Tipo K, para fabricação da 'junta quente' diretamente no campo.",
+      "descricao": "Fio maciço termopar genuíno Tipo K, para fabricação da 'junta quente' diretamente no campo. Isolado por uma dupla camada trançada de Fibra de Vidro contínua (Fiberglass) e impregnado com resina de silicone, capaz de suportar as duras condições de calor irradiante do tratamento térmico. Não gera gases tóxicos sob calor.",
+      "especificacoes": [
+        {
+          "rotulo": "Ligas Metálicas",
+          "valor": "Fio Genuíno Cromel / Alumel"
+        },
+        {
+          "rotulo": "Isolamento",
+          "valor": "Fibra de Vidro Trançada (Alta Performance)"
+        },
+        {
+          "rotulo": "Temperatura de Pico da Capa",
+          "valor": "700°C a 800°C"
+        },
+        {
+          "rotulo": "Bitola",
+          "valor": "20 AWG ou 24 AWG Sólido"
+        },
+        {
+          "rotulo": "Fornecimento",
+          "valor": "Bobina/ Rolo de 100 metros"
+        }
+      ],
+      "destaques": [
+        {
+          "rotulo": "Ligas Metálicas",
+          "valor": "Fio Genuíno Cromel / Alumel"
+        },
+        {
+          "rotulo": "Isolamento",
+          "valor": "Fibra de Vidro Trançada (Alta Performance)"
+        },
+        {
+          "rotulo": "Temperatura de Pico da Capa",
+          "valor": "700°C a 800°C"
+        }
+      ],
+      "marcasReferencia": [],
+      "modelosReferencia": [],
+      "opcoes": [
+        {
+          "nome": "Bitola",
+          "valores": [
+            "20 AWG",
+            "24 AWG"
+          ]
+        }
+      ],
+      "facetas": {
+        "aplicacao": [
+          "Medição e registro de temperatura"
+        ],
+        "corrente": [],
+        "temperatura": [
+          "800 °C"
+        ],
+        "material": [
+          "Fibra de vidro"
+        ],
+        "sinal": [
+          "Termopar Tipo K"
+        ]
+      },
+      "aplicacao": "Cortado no comprimento exato necessário no campo, soldado na peça para medir a real temperatura do metal bruto.",
+      "nomeInternacional": "Bare Thermocouple Wire Type K with Fiberglass Insulation",
+      "ncm": "9025.90.10",
+      "imagens": [
+        {
+          "src": "assets/images/produtos/instrumentacao-controle/022-fio-de-termopar-nu-com-fibra-de-vidro-80/01.webp",
+          "thumb": "assets/images/produtos/instrumentacao-controle/022-fio-de-termopar-nu-com-fibra-de-vidro-80/01-600.webp",
+          "largura": 1080,
+          "altura": 1080,
+          "fundo": "#cfcfd1",
+          "alt": "Fio de Termopar Nu com Fibra de Vidro (800°C) — fotografia oficial 1 de 2",
+          "origem": "https://hotworkbrasil.com.br/wp-content/uploads/2026/05/24.png"
+        },
+        {
+          "src": "assets/images/produtos/instrumentacao-controle/022-fio-de-termopar-nu-com-fibra-de-vidro-80/02.webp",
+          "thumb": "assets/images/produtos/instrumentacao-controle/022-fio-de-termopar-nu-com-fibra-de-vidro-80/02-600.webp",
+          "largura": 1080,
+          "altura": 1080,
+          "fundo": "#dedede",
+          "alt": "Fio de Termopar Nu com Fibra de Vidro (800°C) — fotografia oficial 2 de 2",
+          "origem": "https://hotworkbrasil.com.br/wp-content/uploads/2026/05/25.png"
+        }
+      ],
+      "origem": "https://hotworkbrasil.com.br/produtos/instrumentacao-controle/",
+      "ordem": 28,
+      "comercial": {
+        "modelo": "venda",
+        "preco": 1380.0,
+        "moeda": "BRL",
+        "precoIlustrativo": true,
+        "disponibilidade": null,
+        "estoque": null
+      },
+      "notas": []
+    },
+    {
+      "id": "instrumentacao-controle-023-conectores-compensados-termopar-macho-femea",
+      "codigo": "023",
+      "slug": "conectores-compensados-termopar-macho-femea",
+      "nome": "Conectores Compensados Termopar (Macho/Fêmea)",
+      "tituloOriginal": "Conectores Compensados Termopar (Macho/Fêmea) - ID: 023",
+      "categoria": {
+        "slug": "instrumentacao-controle",
+        "nome": "Instrumentação e Controle"
+      },
+      "tipo": "Conectores",
+      "resumo": "Conjunto de conectores industriais Standard (Tamanho Grande, pinos grossos redondos) projetados especificamente para sensores de temperatura.",
+      "descricao": "Conjunto de conectores industriais Standard (Tamanho Grande, pinos grossos redondos) projetados especificamente para sensores de temperatura. A grande vantagem tecnológica é que os contatos internos são usinados utilizando as mesmas ligas metálicas do termopar (Cromel e Alumel), eliminando o erro de 'junta fria' que conectores de latão comum causariam.",
+      "especificacoes": [
+        {
+          "rotulo": "Padrão de Tamanho",
+          "valor": "Standard (Pino Redondo)"
+        },
+        {
+          "rotulo": "Calibração da Liga",
+          "valor": "Tipo K"
+        },
+        {
+          "rotulo": "Padrão de Cor",
+          "valor": "Amarelo (Norma ANSI)"
+        },
+        {
+          "rotulo": "Material do Corpo",
+          "valor": "Termoplástico carregado com fibra de vidro (suporta 200°C)"
+        },
+        {
+          "rotulo": "Fixação do Cabo",
+          "valor": "Bornes internos parafusáveis antiesmagamento."
+        }
+      ],
+      "destaques": [
+        {
+          "rotulo": "Padrão de Tamanho",
+          "valor": "Standard (Pino Redondo)"
+        },
+        {
+          "rotulo": "Calibração da Liga",
+          "valor": "Tipo K"
+        },
+        {
+          "rotulo": "Padrão de Cor",
+          "valor": "Amarelo (Norma ANSI)"
+        }
+      ],
+      "marcasReferencia": [],
+      "modelosReferencia": [],
+      "opcoes": [],
+      "facetas": {
+        "aplicacao": [
+          "Medição e registro de temperatura"
+        ],
+        "corrente": [],
+        "temperatura": [],
+        "material": [],
+        "sinal": [
+          "Termopar Tipo K"
+        ]
+      },
+      "aplicacao": "Plugar e desplugar os cabos de medição de forma rápida no campo, sem gerar erros de leitura no gráfico",
+      "nomeInternacional": "Standard Thermocouple Plug and Jack Connectors (Type K)",
+      "ncm": "8536.69.90",
+      "imagens": [
+        {
+          "src": "assets/images/produtos/instrumentacao-controle/023-conectores-compensados-termopar-macho-fe/01.webp",
+          "thumb": "assets/images/produtos/instrumentacao-controle/023-conectores-compensados-termopar-macho-fe/01-600.webp",
+          "largura": 1080,
+          "altura": 1080,
+          "fundo": "#f2f2f2",
+          "alt": "Conectores Compensados Termopar (Macho/Fêmea) — fotografia oficial",
+          "origem": "https://hotworkbrasil.com.br/wp-content/uploads/2026/05/26.png"
+        }
+      ],
+      "origem": "https://hotworkbrasil.com.br/produtos/instrumentacao-controle/",
+      "ordem": 29,
+      "comercial": {
+        "modelo": "venda",
+        "preco": 46.5,
+        "moeda": "BRL",
+        "precoIlustrativo": true,
+        "disponibilidade": null,
+        "estoque": null
+      },
+      "notas": []
+    },
+    {
+      "id": "instrumentacao-controle-024-unidade-de-solda-de-termopar-tau",
+      "codigo": "024",
+      "slug": "unidade-de-solda-de-termopar-tau",
+      "nome": "Unidade de Solda de Termopar (TAU)",
+      "tituloOriginal": "Unidade de Solda de Termopar (TAU) - ID: 024",
+      "categoria": {
+        "slug": "instrumentacao-controle",
+        "nome": "Instrumentação e Controle"
+      },
+      "tipo": "Equipamentos de solda",
+      "resumo": "Máquina de solda portátil ultra especializada por descarga capacitiva.",
+      "descricao": "Máquina de solda portátil ultra especializada por descarga capacitiva. O equipamento carrega grandes capacitores e descarrega a energia em frações de segundo, micro fundindo o fio do termopar diretamente na parede do vaso/tubo. Este método garante contato térmico perfeito (100% acurado) sem criar poças de fusão perigosas que afetem a metalurgia da peça base.",
+      "especificacoes": [
+        {
+          "rotulo": "Tecnologia",
+          "valor": "Descarga Capacitiva Controlada (DC)"
+        },
+        {
+          "rotulo": "Controle de Energia",
+          "valor": "Ajustável em Joules conforme a bitola do fio"
+        },
+        {
+          "rotulo": "Acessórios Incluídos",
+          "valor": "Alicate de aterramento magnético rápido, Caneta aplicadora, e bateria recarregável"
+        },
+        {
+          "rotulo": "Alimentação para recarga",
+          "valor": "110/220V Bivolt."
+        }
+      ],
+      "destaques": [
+        {
+          "rotulo": "Tecnologia",
+          "valor": "Descarga Capacitiva Controlada (DC)"
+        },
+        {
+          "rotulo": "Controle de Energia",
+          "valor": "Ajustável em Joules conforme a bitola do fio"
+        },
+        {
+          "rotulo": "Acessórios Incluídos",
+          "valor": "Alicate de aterramento magnético rápido, Caneta aplicadora, e bateria recarregável"
+        }
+      ],
+      "marcasReferencia": [],
+      "modelosReferencia": [],
+      "opcoes": [],
+      "facetas": {
+        "aplicacao": [
+          "Medição e registro de temperatura"
+        ],
+        "corrente": [],
+        "temperatura": [],
+        "material": [],
+        "sinal": []
+      },
+      "aplicacao": "Equipamento obrigatório por norma para afixar o fio do sensor de temperatura diretamente na peça metálica.",
+      "nomeInternacional": "Thermocouple Attachment Unit (Capacitive Discharge Welder)",
+      "ncm": "8515.80.90",
+      "imagens": [
+        {
+          "src": "assets/images/produtos/instrumentacao-controle/024-unidade-de-solda-de-termopar-tau/01.webp",
+          "thumb": "assets/images/produtos/instrumentacao-controle/024-unidade-de-solda-de-termopar-tau/01-600.webp",
+          "largura": 1080,
+          "altura": 1080,
+          "fundo": "#c8c8ca",
+          "alt": "Unidade de Solda de Termopar (TAU) — fotografia oficial",
+          "origem": "https://hotworkbrasil.com.br/wp-content/uploads/2026/05/27.png"
+        }
+      ],
+      "origem": "https://hotworkbrasil.com.br/produtos/instrumentacao-controle/",
+      "ordem": 30,
+      "comercial": {
+        "modelo": "venda",
+        "preco": 9870.0,
+        "moeda": "BRL",
+        "precoIlustrativo": true,
+        "disponibilidade": null,
+        "estoque": null
+      },
+      "notas": []
+    }
+  ],
+  "precosIlustrativos": true,
+  "avisoPrecos": "Valores fictícios, criados apenas para o protótipo. Não representam preços comerciais do Grupo Hotwork Brasil."
+}

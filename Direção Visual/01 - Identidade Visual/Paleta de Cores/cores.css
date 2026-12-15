@@ -1,0 +1,47 @@
+/* Paleta do e-commerce. Variáveis --hw-* existem em assets/css/tokens.css;
+   --dv-* nomeiam valores usados literalmente no CSS (apenas referência). */
+:root {
+  --hw-brand-primary: #bf3131; /* Vermelho da marca — Vermelho institucional (certificações ISO no header) */
+  --hw-red: #c73636; /* Vermelho de ação — Cor primária de ação: comprar */
+  --hw-blue: #3a8cc8; /* Azul técnico — Hover e foco: resposta da interface */
+  --hw-red-bright: #e04442; /* Vermelho brilhante — Marcadores e sinais de atenção sobre fundo escuro */
+  --hw-orange: #f05a28; /* Laranja — Marcador de categoria */
+  --hw-blue-light: #b9dcf4; /* Azul claro — Ícones e ações secundárias em mono sobre escuro */
+  --hw-blue-deep: #1d6f9f; /* Azul profundo — Estado pressionado */
+  --hw-blue-ink: #21658d; /* Azul tinta — Texto de ação sobre o footer claro */
+  --hw-bg-deep: #080d11; /* Fundo profundo — Fundo mais escuro */
+  --hw-bg-header: #0b1014; /* Fundo do header — Fundo principal do marketplace e dos painéis; tinta sobre superfícies claras */
+  --hw-surface: #111a20; /* Superfície — Superfície alternada */
+  --hw-paper-2: #f2f4f4; /* Papel — Fundo claro de seção */
+  --hw-surface-raised: #16212a; /* Superfície elevada — Superfície dos cards e da barra de ferramentas */
+  --dv-card-em-hover: #1a2731; /* Card em hover — Superfície do card sob o cursor */
+  --hw-paper: #f5f7f6; /* Superfície de fotografia — Fundo padrão atrás das fotografias */
+  --dv-card-de-nicho-padrao: #e6e8e8; /* Card de nicho (padrão) — Fundo de reserva do card de nicho */
+  --hw-text: #f2f5f4; /* Texto — Texto corrido sobre escuro */
+  --hw-text-strong: #f5f8f8; /* Texto forte — Títulos e eyebrows sobre escuro */
+  --dv-branco: #ffffff; /* Branco — Máximo contraste */
+  --hw-ink: #17252d; /* Tinta — Texto sobre superfícies claras */
+  --hw-muted: #b6c2c7; /* Texto atenuado — Informação secundária sobre escuro */
+  --dv-contexto-da-marca: #b8c5ca; /* Contexto da marca — Subtítulo do bloco de marca */
+  --hw-ink-muted: #52646b; /* Tinta atenuada — Informação secundária sobre claro */
+  --dv-botao-claro: #f4f7f6; /* Botão claro — Fundo do botão claro e da opção escolhida */
+  --hw-success: #4cc38a; /* Sucesso — Confirmação de ação */
+  --dv-texto-sobre-sucesso: #06281a; /* Texto sobre sucesso — Texto/ícone sobre o verde */
+  --hw-error: #ff8f8a; /* Erro — Mensagens e contorno de erro */
+  --dv-whatsapp-demonstrativo: #25d366; /* WhatsApp (demonstrativo) — Cor da marca WhatsApp no botão flutuante */
+  --hw-line: rgb(235 241 241 / 20%); /* Linha — Divisórias e bordas padrão sobre escuro */
+  --hw-line-soft: rgb(235 241 241 / 12%); /* Linha suave — Divisórias internas (barra, especificações do card, filtros) */
+  --hw-line-strong: rgb(255 255 255 / 62%); /* Linha forte — Borda dos botões outline, do carrinho do header e do "Fale conosco" */
+  --hw-ink-line: rgb(23 37 45 / 16%); /* Linha sobre claro — Divisórias no footer e no painel de resumo */
+  --dv-overlay-de-painel: rgb(5 10 13 / 78%); /* Overlay de painel — Escurece a página atrás do mini carrinho e dos filtros */
+  --dv-fundo-do-lightbox: rgb(5 10 13 / 96%); /* Fundo do lightbox — Fundo da ampliação de fotografia */
+  --dv-etiqueta-ampliar: rgb(11 16 20 / 88%); /* Etiqueta "Ampliar" — Indicador de ampliação sobre a fotografia */
+  --dv-barra-fixa-de-compra-celular: rgb(11 16 20 / 96%); /* Barra fixa de compra (celular) — Barra inferior da página de produto em até 600 px */
+  --dv-hover-azul: rgb(58 140 200 / 18%); /* Hover azul — Fundo de hover do botão Filtros e dos botões de ícone */
+  --dv-hover-da-quantidade: rgb(58 140 200 / 20%); /* Hover da quantidade — Hover dos botões − e + */
+  --dv-etiqueta-de-filtro: rgb(58 140 200 / 16%); /* Etiqueta de filtro — Fundo das etiquetas de filtros ativos (borda a 55%) */
+  --dv-campo-em-foco: rgb(58 140 200 / 8%); /* Campo em foco — Fundo dos campos em foco e das notas informativas */
+  --dv-pagamento-escolhido: rgb(199 54 54 / 14%); /* Pagamento escolhido — Fundo da forma de pagamento selecionada */
+  --dv-fundo-do-resumo-de-erros: rgb(224 68 66 / 12%); /* Fundo do resumo de erros — Caixa de erros do checkout */
+  --dv-nicho-nao-selecionado: rgb(11 16 20 / 42%); /* Nicho não selecionado — Texto dos nichos que recuam quando outro está selecionado (foto a 45% e em tons de cinza) */
+}

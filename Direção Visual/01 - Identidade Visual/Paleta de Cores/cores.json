@@ -1,0 +1,332 @@
+{
+  "cores": {
+    "Vermelho da marca": {
+      "valor": "#bf3131",
+      "rgb": "rgb(191, 49, 49)",
+      "variavel": "--hw-brand-primary",
+      "grupo": "Institucionais",
+      "funcao": "Vermelho institucional (certificações ISO no header)",
+      "aplicacao": "Certificações do header; ícone do botão \"Todos os Produtos\"; contorno de foco sobre superfícies claras; ícone dos links no painel claro; hover dos links do footer"
+    },
+    "Vermelho de ação": {
+      "valor": "#c73636",
+      "rgb": "rgb(199, 54, 54)",
+      "variavel": "--hw-red",
+      "grupo": "Institucionais",
+      "funcao": "Cor primária de ação: comprar",
+      "aplicacao": "Botão primário, \"Adicionar ao carrinho\", botão do carrinho na barra, contador do header, barra do nicho ativo, sublinhado do item ativo do menu, caixa marcada do filtro"
+    },
+    "Azul técnico": {
+      "valor": "#3a8cc8",
+      "rgb": "rgb(58, 140, 200)",
+      "variavel": "--hw-blue",
+      "grupo": "Institucionais",
+      "funcao": "Hover e foco: resposta da interface",
+      "aplicacao": "Fundo de hover dos botões vermelhos e claros, foco dos campos, marcador da categoria Elétrica, barra lateral da faixa de chamada"
+    },
+    "Vermelho brilhante": {
+      "valor": "#e04442",
+      "rgb": "rgb(224, 68, 66)",
+      "variavel": "--hw-red-bright",
+      "grupo": "Destaque",
+      "funcao": "Marcadores e sinais de atenção sobre fundo escuro",
+      "aplicacao": "Quadrado do eyebrow, \"R$\" dos preços, marcador da etapa atual, barra do resumo de erros, hover dos links do menu, contagem nos grupos de filtro"
+    },
+    "Laranja": {
+      "valor": "#f05a28",
+      "rgb": "rgb(240, 90, 40)",
+      "variavel": "--hw-orange",
+      "grupo": "Destaque",
+      "funcao": "Marcador de categoria",
+      "aplicacao": "Quadrado da categoria Suprimentos Gerais (cards e abas)"
+    },
+    "Azul claro": {
+      "valor": "#b9dcf4",
+      "rgb": "rgb(185, 220, 244)",
+      "variavel": "--hw-blue-light",
+      "grupo": "Destaque",
+      "funcao": "Ícones e ações secundárias em mono sobre escuro",
+      "aplicacao": "Ícones da barra (busca, filtros), links mono (\"Limpar filtros\", \"Ficha técnica completa\"), marcador da categoria Instrumentação e Controle"
+    },
+    "Azul profundo": {
+      "valor": "#1d6f9f",
+      "rgb": "rgb(29, 111, 159)",
+      "variavel": "--hw-blue-deep",
+      "grupo": "Destaque",
+      "funcao": "Estado pressionado",
+      "aplicacao": "Fundo do botão \"Adicionar ao carrinho\" pressionado; ponto final do gradiente da faixa de chamada"
+    },
+    "Azul tinta": {
+      "valor": "#21658d",
+      "rgb": "rgb(33, 101, 141)",
+      "variavel": "--hw-blue-ink",
+      "grupo": "Destaque",
+      "funcao": "Texto de ação sobre o footer claro",
+      "aplicacao": "Botão \"Fale conosco\" do footer"
+    },
+    "Fundo profundo": {
+      "valor": "#080d11",
+      "rgb": "rgb(8, 13, 17)",
+      "variavel": "--hw-bg-deep",
+      "grupo": "Fundos",
+      "funcao": "Fundo mais escuro",
+      "aplicacao": "Hero, página de produto (coluna de informações), relacionados"
+    },
+    "Fundo do header": {
+      "valor": "#0b1014",
+      "rgb": "rgb(11, 16, 20)",
+      "variavel": "--hw-bg-header",
+      "grupo": "Fundos",
+      "funcao": "Fundo principal do marketplace e dos painéis; tinta sobre superfícies claras",
+      "aplicacao": "Header após rolagem, seção do marketplace, painéis laterais, texto e moldura dos cards de nicho, botão \"Todos os Produtos\""
+    },
+    "Superfície": {
+      "valor": "#111a20",
+      "rgb": "rgb(17, 26, 32)",
+      "variavel": "--hw-surface",
+      "grupo": "Fundos",
+      "funcao": "Superfície alternada",
+      "aplicacao": "Faixa de abas da barra, ficha técnica, rodapé do painel de filtros"
+    },
+    "Papel": {
+      "valor": "#f2f4f4",
+      "rgb": "rgb(242, 244, 244)",
+      "variavel": "--hw-paper-2",
+      "grupo": "Fundos",
+      "funcao": "Fundo claro de seção",
+      "aplicacao": "Seção de escolha de nichos, painel de resumo do carrinho/checkout"
+    },
+    "Superfície elevada": {
+      "valor": "#16212a",
+      "rgb": "rgb(22, 33, 42)",
+      "variavel": "--hw-surface-raised",
+      "grupo": "Cards",
+      "funcao": "Superfície dos cards e da barra de ferramentas",
+      "aplicacao": "Card de produto (repouso), barra de busca/filtros"
+    },
+    "Card em hover": {
+      "valor": "#1a2731",
+      "rgb": "rgb(26, 39, 49)",
+      "variavel": "literal (movimento.css)",
+      "grupo": "Cards",
+      "funcao": "Superfície do card sob o cursor",
+      "aplicacao": "Card de produto em hover (desktop com mouse)"
+    },
+    "Superfície de fotografia": {
+      "valor": "#f5f7f6",
+      "rgb": "rgb(245, 247, 246)",
+      "variavel": "--hw-paper",
+      "grupo": "Cards",
+      "funcao": "Fundo padrão atrás das fotografias",
+      "aplicacao": "Usado quando o produto não tem cor de fundo própria (--fundo); cada fotografia tem sua cor de fundo medida no JSON"
+    },
+    "Card de nicho (padrão)": {
+      "valor": "#e6e8e8",
+      "rgb": "rgb(230, 232, 232)",
+      "variavel": "literal (ecommerce.css)",
+      "grupo": "Cards",
+      "funcao": "Fundo de reserva do card de nicho",
+      "aplicacao": "Cada nicho usa a cor medida da sua fotografia: Elétrica #e0dfe2, Suprimentos #f1eff0, Instrumentação #e6e5e5"
+    },
+    "Texto": {
+      "valor": "#f2f5f4",
+      "rgb": "rgb(242, 245, 244)",
+      "variavel": "--hw-text",
+      "grupo": "Textos principais",
+      "funcao": "Texto corrido sobre escuro",
+      "aplicacao": "Parágrafos, valores das especificações, campos"
+    },
+    "Texto forte": {
+      "valor": "#f5f8f8",
+      "rgb": "rgb(245, 248, 248)",
+      "variavel": "--hw-text-strong",
+      "grupo": "Textos principais",
+      "funcao": "Títulos e eyebrows sobre escuro",
+      "aplicacao": "Eyebrow, texto do hero, faixa de chamada"
+    },
+    "Branco": {
+      "valor": "#ffffff",
+      "rgb": "rgb(255, 255, 255)",
+      "variavel": "literal",
+      "grupo": "Textos principais",
+      "funcao": "Máximo contraste",
+      "aplicacao": "Nomes de produto, preços, botões vermelhos, estados ativos"
+    },
+    "Tinta": {
+      "valor": "#17252d",
+      "rgb": "rgb(23, 37, 45)",
+      "variavel": "--hw-ink",
+      "grupo": "Textos principais",
+      "funcao": "Texto sobre superfícies claras",
+      "aplicacao": "Footer, painel de resumo, títulos de seção clara"
+    },
+    "Texto atenuado": {
+      "valor": "#b6c2c7",
+      "rgb": "rgb(182, 194, 199)",
+      "variavel": "--hw-muted",
+      "grupo": "Textos secundários",
+      "funcao": "Informação secundária sobre escuro",
+      "aplicacao": "Rótulos mono, contagens, metadados, links inativos"
+    },
+    "Contexto da marca": {
+      "valor": "#b8c5ca",
+      "rgb": "rgb(184, 197, 202)",
+      "variavel": "literal (global.css)",
+      "grupo": "Textos secundários",
+      "funcao": "Subtítulo do bloco de marca",
+      "aplicacao": "\"Ecossistema industrial\" e separadores no header"
+    },
+    "Tinta atenuada": {
+      "valor": "#52646b",
+      "rgb": "rgb(82, 100, 107)",
+      "variavel": "--hw-ink-muted",
+      "grupo": "Textos secundários",
+      "funcao": "Informação secundária sobre claro",
+      "aplicacao": "Footer, rótulos do resumo, legendas sobre papel"
+    },
+    "Botão claro": {
+      "valor": "#f4f7f6",
+      "rgb": "rgb(244, 247, 246)",
+      "variavel": "literal (global.css)",
+      "grupo": "Botões",
+      "funcao": "Fundo do botão claro e da opção escolhida",
+      "aplicacao": "Botão \"Ver meu carrinho\" da faixa vermelha, hover do botão outline, opção selecionada na página de produto"
+    },
+    "Sucesso": {
+      "valor": "#4cc38a",
+      "rgb": "rgb(76, 195, 138)",
+      "variavel": "--hw-success",
+      "grupo": "Confirmações",
+      "funcao": "Confirmação de ação",
+      "aplicacao": "Botão em \"Adicionado\", selo \"No carrinho\""
+    },
+    "Texto sobre sucesso": {
+      "valor": "#06281a",
+      "rgb": "rgb(6, 40, 26)",
+      "variavel": "literal",
+      "grupo": "Confirmações",
+      "funcao": "Texto/ícone sobre o verde",
+      "aplicacao": "Rótulo \"Adicionado\" e selo"
+    },
+    "Erro": {
+      "valor": "#ff8f8a",
+      "rgb": "rgb(255, 143, 138)",
+      "variavel": "--hw-error",
+      "grupo": "Erros",
+      "funcao": "Mensagens e contorno de erro",
+      "aplicacao": "Campos inválidos, links do resumo de erros"
+    },
+    "WhatsApp (demonstrativo)": {
+      "valor": "#25d366",
+      "rgb": "rgb(37, 211, 102)",
+      "variavel": "literal (global.css)",
+      "grupo": "Externos",
+      "funcao": "Cor da marca WhatsApp no botão flutuante",
+      "aplicacao": "Botão flutuante demonstrativo — não faz parte da paleta Hotwork"
+    }
+  },
+  "transparencias": {
+    "Linha": {
+      "valor": "rgb(235 241 241 / 20%)",
+      "variavel": "--hw-line",
+      "grupo": "Bordas",
+      "funcao": "Divisórias e bordas padrão sobre escuro"
+    },
+    "Linha suave": {
+      "valor": "rgb(235 241 241 / 12%)",
+      "variavel": "--hw-line-soft",
+      "grupo": "Bordas",
+      "funcao": "Divisórias internas (barra, especificações do card, filtros)"
+    },
+    "Linha forte": {
+      "valor": "rgb(255 255 255 / 62%)",
+      "variavel": "--hw-line-strong",
+      "grupo": "Bordas",
+      "funcao": "Borda dos botões outline, do carrinho do header e do \"Fale conosco\""
+    },
+    "Linha sobre claro": {
+      "valor": "rgb(23 37 45 / 16%)",
+      "variavel": "--hw-ink-line",
+      "grupo": "Bordas",
+      "funcao": "Divisórias no footer e no painel de resumo"
+    },
+    "Overlay de painel": {
+      "valor": "rgb(5 10 13 / 78%)",
+      "variavel": "literal (movimento.css)",
+      "grupo": "Overlays",
+      "funcao": "Escurece a página atrás do mini carrinho e dos filtros"
+    },
+    "Fundo do lightbox": {
+      "valor": "rgb(5 10 13 / 96%)",
+      "variavel": "literal (movimento.css)",
+      "grupo": "Overlays",
+      "funcao": "Fundo da ampliação de fotografia"
+    },
+    "Etiqueta \"Ampliar\"": {
+      "valor": "rgb(11 16 20 / 88%)",
+      "variavel": "literal (ecommerce.css)",
+      "grupo": "Overlays",
+      "funcao": "Indicador de ampliação sobre a fotografia"
+    },
+    "Barra fixa de compra (celular)": {
+      "valor": "rgb(11 16 20 / 96%)",
+      "variavel": "literal (ecommerce.css)",
+      "grupo": "Overlays",
+      "funcao": "Barra inferior da página de produto em até 600 px"
+    },
+    "Hover azul": {
+      "valor": "rgb(58 140 200 / 18%)",
+      "variavel": "literal",
+      "grupo": "Estados ativos",
+      "funcao": "Fundo de hover do botão Filtros e dos botões de ícone"
+    },
+    "Hover da quantidade": {
+      "valor": "rgb(58 140 200 / 20%)",
+      "variavel": "literal",
+      "grupo": "Estados ativos",
+      "funcao": "Hover dos botões − e +"
+    },
+    "Etiqueta de filtro": {
+      "valor": "rgb(58 140 200 / 16%)",
+      "variavel": "literal",
+      "grupo": "Estados ativos",
+      "funcao": "Fundo das etiquetas de filtros ativos (borda a 55%)"
+    },
+    "Campo em foco": {
+      "valor": "rgb(58 140 200 / 8%)",
+      "variavel": "literal",
+      "grupo": "Estados ativos",
+      "funcao": "Fundo dos campos em foco e das notas informativas"
+    },
+    "Pagamento escolhido": {
+      "valor": "rgb(199 54 54 / 14%)",
+      "variavel": "literal",
+      "grupo": "Estados ativos",
+      "funcao": "Fundo da forma de pagamento selecionada"
+    },
+    "Fundo do resumo de erros": {
+      "valor": "rgb(224 68 66 / 12%)",
+      "variavel": "literal",
+      "grupo": "Erros",
+      "funcao": "Caixa de erros do checkout"
+    },
+    "Desabilitado": {
+      "valor": "opacity: .45",
+      "variavel": ".hw-btn[disabled]",
+      "grupo": "Elementos desabilitados",
+      "funcao": "Botões desabilitados ficam a 45% de opacidade, sem sombra"
+    },
+    "Quantidade mínima": {
+      "valor": "opacity: .3",
+      "variavel": ".hw-qty button[disabled]",
+      "grupo": "Elementos desabilitados",
+      "funcao": "Botão \"−\" quando a quantidade é 1"
+    },
+    "Nicho não selecionado": {
+      "valor": "rgb(11 16 20 / 42%)",
+      "variavel": "literal",
+      "grupo": "Elementos desabilitados",
+      "funcao": "Texto dos nichos que recuam quando outro está selecionado (foto a 45% e em tons de cinza)"
+    }
+  }
+}

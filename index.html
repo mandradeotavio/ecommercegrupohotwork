@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="pt-BR" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Produtos | Grupo Hotwork — Equipamentos, componentes e suprimentos industriais</title>
+  <meta name="description" content="Catálogo de equipamentos, componentes e suprimentos especializados para aplicações industriais, engenharia térmica e controle de processos.">
+  <meta name="theme-color" content="#0b1014">
+  <link rel="icon" type="image/webp" href="assets/images/brand/logo-simbolo.webp">
+  <link rel="preload" href="assets/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/data/produtos.json?v=20261202b" as="fetch" crossorigin>
+  <link rel="stylesheet" href="assets/css/tokens.css?v=20261202b">
+  <link rel="stylesheet" href="assets/css/global.css?v=20261202b">
+  <link rel="stylesheet" href="assets/css/componentes.css?v=20261202b">
+  <link rel="stylesheet" href="assets/css/ecommerce.css?v=20261202b">
+  <link rel="stylesheet" href="assets/css/movimento.css?v=20261202b">
+</head>
+<body data-pagina="produtos">
+  <div data-hw-header></div>
+
+  <main id="conteudo" class="has-hero" tabindex="-1">
+
+    <!-- Hero ---------------------------------------------------------------->
+    <section class="pr-hero" aria-labelledby="hero-titulo">
+      <div class="pr-hero__media" aria-hidden="true">
+        <img src="assets/images/institucional/hotwork-plant.jpg" alt="" width="1350" height="479" fetchpriority="high">
+      </div>
+      <div class="hw-container pr-hero__inner">
+        <nav class="hw-breadcrumb" aria-label="Trilha de navegação">
+          <ol>
+            <li><a href="#" data-demo>Home</a></li>
+            <li><span aria-current="page">Produtos</span></li>
+          </ol>
+        </nav>
+        <div class="pr-hero__main">
+          <h1 class="hw-display hw-reveal" id="hero-titulo">Tecnologia<br>e precisão <span>para a indústria.</span></h1>
+          <p class="pr-hero__copy hw-reveal" style="--reveal-delay:140ms">Equipamentos, componentes e suprimentos para engenharia térmica e controle de processos.</p>
+        </div>
+        <div class="pr-hero__foot">
+          <a class="pr-hero__cue" href="#catalogo"><i aria-hidden="true">↓</i>Ver catálogo</a>
+          <span><span data-total-produtos>30</span> produtos · 3 categorias</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Categorias ---------------------------------------------------------->
+    <section class="cat-nav" aria-labelledby="categorias-titulo">
+      <div class="hw-container">
+        <h2 class="hw-sr-only" id="categorias-titulo">Categorias</h2>
+        <div class="cat-nav__grid" data-categorias></div>
+        <div class="cat-nav__all" data-todos></div>
+      </div>
+    </section>
+
+    <!-- Vitrine ------------------------------------------------------------->
+    <section class="catalogo" id="catalogo" aria-labelledby="catalogo-titulo">
+      <div class="hw-container">
+        <div class="catalogo__head">
+          <h2 class="hw-display" id="catalogo-titulo" data-titulo tabindex="-1">Todos os produtos</h2>
+          <p class="hw-price-note">Preços ilustrativos para fins de prototipagem.</p>
+        </div>
+
+        <div class="mk-bar">
+          <div class="mk-bar__main">
+            <div class="search" role="search">
+              <label class="hw-sr-only" for="busca">Buscar no catálogo</label>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M10.5 17a6.5 6.5 0 1 0 0-13 6.5 6.5 0 0 0 0 13Zm5-1.5L20 20" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+              <input class="hw-input" type="search" id="busca" name="q" placeholder="Buscar produto, modelo ou código..." autocomplete="off" spellcheck="false" enterkeyhint="search">
+              <button type="button" class="search__clear" aria-label="Limpar busca" hidden>×</button>
+            </div>
+            <button type="button" class="mk-btn" data-abrir-filtros aria-haspopup="dialog" aria-controls="filtros">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 7h10m4 0h2M4 17h2m4 0h10M14 4.5v5M6 14.5v5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+              Filtros <b hidden>0</b>
+            </button>
+            <div class="mk-sort">
+              <label for="ordenar">Ordenar</label>
+              <select class="hw-select" id="ordenar" name="ord"></select>
+            </div>
+            <div class="view-toggle" role="group" aria-label="Modo de visualização">
+              <button type="button" data-vista="grade" aria-pressed="true" aria-label="Visualizar em grade"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4.5 4.5h6v6h-6zM13.5 4.5h6v6h-6zM4.5 13.5h6v6h-6zM13.5 13.5h6v6h-6z" stroke="currentColor" stroke-width="1.5"/></svg></button>
+              <button type="button" data-vista="lista" aria-pressed="false" aria-label="Visualizar em lista"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16" stroke="currentColor" stroke-width="1.5"/></svg></button>
+            </div>
+            <button type="button" class="mk-cart" data-abrir-carrinho aria-haspopup="dialog" aria-label="Abrir meu carrinho">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 4.5h2.6l2.1 10.2h9.9L19.5 8H6.6M9 19.2a.9.9 0 1 0 0-1.8.9.9 0 0 0 0 1.8Zm8 0a.9.9 0 1 0 0-1.8.9.9 0 0 0 0 1.8Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <span class="mk-cart__n" data-contador data-vazio="true">0</span>
+              <span class="mk-cart__total" data-total-carrinho>R$ 0,00</span>
+            </button>
+          </div>
+          <div class="mk-bar__sub">
+            <div class="cat-tabs" data-abas-cat role="group" aria-label="Categoria"></div>
+            <p class="catalogo__count" data-contagem role="status" aria-live="polite"></p>
+          </div>
+        </div>
+
+        <div class="active-filters" data-ativos aria-label="Filtros ativos"></div>
+
+        <div class="p-grid" data-grade data-view="grade" aria-label="Produtos"></div>
+        <div data-sem-resultados hidden></div>
+        <div class="catalogo__more" data-mais hidden>
+          <div class="catalogo__progress" aria-hidden="true"><i data-progresso></i></div>
+          <p class="hw-caption" data-mais-texto></p>
+          <button type="button" class="hw-btn hw-btn--outline" data-carregar-mais>Carregar mais produtos <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="1.5"/></svg></button>
+        </div>
+        <noscript><p class="hw-note" style="margin-top:24px">O catálogo deste protótipo é montado com JavaScript. Ative o JavaScript no navegador para visualizar os produtos.</p></noscript>
+      </div>
+
+      <!-- Painel de filtros (expansível) -->
+      <aside class="filters" id="filtros" role="dialog" aria-modal="true" aria-labelledby="filtros-titulo" aria-hidden="true" inert>
+        <div class="filters__head">
+          <h3 id="filtros-titulo">Filtros</h3>
+          <button type="button" class="clear-all" data-limpar>Limpar</button>
+          <button type="button" class="hw-icon-btn filters__close" aria-label="Fechar filtros"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" stroke="currentColor" stroke-width="1.5"/></svg></button>
+        </div>
+        <div class="filters__scroll" data-filtros></div>
+        <div class="filters__foot">
+          <button type="button" class="hw-btn hw-btn--primary hw-btn--block" data-fechar-filtros>Ver produtos <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6" stroke="currentColor" stroke-width="1.5"/></svg></button>
+        </div>
+      </aside>
+    </section>
+
+    <!-- Chamada para o carrinho -------------------------------------------------->
+    <section class="cta-band" aria-labelledby="cta-titulo">
+      <div class="hw-container cta-band__content">
+        <h2 class="hw-display" id="cta-titulo">Pronto para comprar?<span>Revise seu carrinho.</span></h2>
+        <a class="hw-btn hw-btn--light" href="carrinho.html">Ver meu carrinho <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14" stroke="currentColor" stroke-width="1.5"/></svg></a>
+      </div>
+    </section>
+  </main>
+
+  <div data-hw-footer></div>
+
+  <script src="assets/js/global.js?v=20261202b"></script>
+  <script src="assets/js/filtros.js?v=20261202b"></script>
+  <script src="assets/js/carrinho.js?v=20261202b"></script>
+  <script src="assets/js/catalogo.js?v=20261202b"></script>
+</body>
+</html>

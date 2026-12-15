@@ -1,0 +1,254 @@
+[
+ [
+  "003",
+  "Elétrica",
+  "Cabo de Alimentação Flexível 4x35mm²",
+  1,
+  "#d0d0d0"
+ ],
+ [
+  "004",
+  "Elétrica",
+  "Cabo de Alimentação Flexível 4x50mm²",
+  1,
+  "#d0d0d0"
+ ],
+ [
+  "005",
+  "Elétrica",
+  "Cabo de Interligação / Extensão Triplo",
+  1,
+  "#f4f4f4"
+ ],
+ [
+  "033",
+  "Elétrica",
+  "Cabo de Interligação / Extensão Duplo",
+  1,
+  "#d5d5d6"
+ ],
+ [
+  "007",
+  "Elétrica",
+  "Conector de Painel e Cabo (300A)",
+  1,
+  "#e5e5e4"
+ ],
+ [
+  "007",
+  "Elétrica",
+  "Conector de Painel e Cabo (300A)",
+  2,
+  "#f0f0f2"
+ ],
+ [
+  "008",
+  "Elétrica",
+  "Contator Tripolar de Potência 65A",
+  1,
+  "#d9d9d9"
+ ],
+ [
+  "010",
+  "Elétrica",
+  "Disjuntor Caixa Moldada Tripolar WEG 125A Modelo DWP250L-125-3",
+  1,
+  "#e0dfe2"
+ ],
+ [
+  "027",
+  "Elétrica",
+  "Barra Chata de Cobre Eletrolítico (Barramento)",
+  1,
+  "#eae1dd"
+ ],
+ [
+  "009",
+  "Elétrica",
+  "Contator de Potência para Alta Corrente SW 200A (Pinos Roscados)",
+  1,
+  "#d1d0d1"
+ ],
+ [
+  "012",
+  "Suprimentos Gerais",
+  "Fita de Aço para Fixação (Inox/Galvanizado)",
+  1,
+  "#c1c1c5"
+ ],
+ [
+  "013",
+  "Suprimentos Gerais",
+  "Selo Metálico (Fecho para Fita de Aço)",
+  1,
+  "#d6d6d6"
+ ],
+ [
+  "014",
+  "Suprimentos Gerais",
+  "Resistência Elétrica Esteira Flexível (15x10)",
+  1,
+  "#c3c3c3"
+ ],
+ [
+  "015",
+  "Suprimentos Gerais",
+  "Resistência Elétrica Esteira Flexível Larga (21x07)",
+  1,
+  "#f4f4f4"
+ ],
+ [
+  "028",
+  "Suprimentos Gerais",
+  "Manta de Fibra Cerâmica 1\" (25mm) / 2\" (50mm)",
+  1,
+  "#98989d"
+ ],
+ [
+  "020",
+  "Suprimentos Gerais",
+  "Fio de Níquel-Cromo (Liga NiCr 80/20)",
+  1,
+  "#f3f3f3"
+ ],
+ [
+  "010",
+  "Suprimentos Gerais",
+  "Papel Gráfico Sanfonado e Fita de Impressão (6 Cores)",
+  1,
+  "#c0bfbf"
+ ],
+ [
+  "010",
+  "Suprimentos Gerais",
+  "Papel Gráfico Sanfonado e Fita de Impressão (6 Cores)",
+  2,
+  "#ecebeb"
+ ],
+ [
+  "010",
+  "Suprimentos Gerais",
+  "Papel Gráfico Sanfonado e Fita de Impressão (6 Cores)",
+  3,
+  "#eceaeb"
+ ],
+ [
+  "016",
+  "Suprimentos Gerais",
+  "Miçanga Cerâmica de Corpo Principal",
+  1,
+  "#e0dedf"
+ ],
+ [
+  "017",
+  "Suprimentos Gerais",
+  "Miçanga Cerâmica Principal com Furo",
+  1,
+  "#e7e5e6"
+ ],
+ [
+  "018",
+  "Suprimentos Gerais",
+  "Miçanga Cerâmica de Extremidade",
+  1,
+  "#f1eff0"
+ ],
+ [
+  "019",
+  "Suprimentos Gerais",
+  "Miçanga Cerâmica Longa para Rabicho",
+  1,
+  "#f1eff0"
+ ],
+ [
+  "006",
+  "Suprimentos Gerais",
+  "Conector de Engate Rápido 60A (Pino Teflon) Conector Macho/Femea 60A + capa + parafuso + pino",
+  1,
+  "#ecebeb"
+ ],
+ [
+  "011",
+  "Suprimentos Gerais",
+  "Máquina de Arquear Manual (Catraca)",
+  1,
+  "#e5e5e5"
+ ],
+ [
+  "025",
+  "Suprimentos Gerais",
+  "Roda de Poliuretano Moldado (Carga Pesada)",
+  1,
+  "#dedede"
+ ],
+ [
+  "026",
+  "Suprimentos Gerais",
+  "Micro ventilador Axial de Exaustão",
+  1,
+  "#dcdbdb"
+ ],
+ [
+  "001",
+  "Instrumentação e Controle",
+  "Controlador de Processos PID (Contemp C514 / C504 / CTM45)",
+  1,
+  "#e6e5e5"
+ ],
+ [
+  "001",
+  "Instrumentação e Controle",
+  "Controlador de Processos PID (Contemp C514 / C504 / CTM45)",
+  2,
+  "#eceaeb"
+ ],
+ [
+  "002",
+  "Instrumentação e Controle",
+  "Registrador Gráfico",
+  1,
+  "#d6d5d5"
+ ],
+ [
+  "002",
+  "Instrumentação e Controle",
+  "Registrador Gráfico",
+  2,
+  "#959495"
+ ],
+ [
+  "021",
+  "Instrumentação e Controle",
+  "Cabo de Extensão de Termopar (Tipo K)",
+  1,
+  "#e1e1e1"
+ ],
+ [
+  "022",
+  "Instrumentação e Controle",
+  "Fio de Termopar Nu com Fibra de Vidro (800°C)",
+  1,
+  "#cfcfd1"
+ ],
+ [
+  "022",
+  "Instrumentação e Controle",
+  "Fio de Termopar Nu com Fibra de Vidro (800°C)",
+  2,
+  "#dedede"
+ ],
+ [
+  "023",
+  "Instrumentação e Controle",
+  "Conectores Compensados Termopar (Macho/Fêmea)",
+  1,
+  "#f2f2f2"
+ ],
+ [
+  "024",
+  "Instrumentação e Controle",
+  "Unidade de Solda de Termopar (TAU)",
+  1,
+  "#c8c8ca"
+ ]
+]

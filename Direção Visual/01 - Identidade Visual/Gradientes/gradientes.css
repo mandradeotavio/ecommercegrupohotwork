@@ -1,0 +1,31 @@
+/* Gradientes e máscaras do e-commerce (valores exatos do projeto) */
+
+/* hero-overlay — Overlay sobre a fotografia do hero: escurece a esquerda (texto) e a base [Em uso] */
+.hero-overlay { background: linear-gradient(90deg, #050a0de8, #07171fa8 44%, #050a0d29), linear-gradient(0deg, rgb(5 10 13 / 80%), transparent 45%); } /* --hw-grad-hero-overlay */
+
+/* faixa-de-chamada — Faixa vermelha "Precisa de ajuda técnica?" no fim da página Produtos [Em uso] */
+.faixa-de-chamada { background: linear-gradient(115deg, #8e2026, #c73636 56%, #1d6f9f 154%); } /* --hw-grad-contact */
+
+/* footer — Fundo do footer claro [Em uso] */
+.footer { background: linear-gradient(110deg, #f7f9f8, #eef3f4 64%, #f7f2f2); } /* --hw-grad-footer */
+
+/* brilho-azul — Brilho radial no canto superior direito do marketplace e da coluna de informações do produto [Em uso] */
+.brilho-azul { background: radial-gradient(circle at 88% 12%, rgb(58 140 200 / 20%), transparent 25%); } /* --hw-glow-blue */
+
+/* prova — Previsto para o cabeçalho das páginas internas; anulado pela revisão v2 (background: none) [Definido, sem efeito visível] */
+.prova { background: linear-gradient(105deg, #111b21, #102a39 54%, #211417); } /* --hw-grad-proof */
+
+/* brilho-vermelho — Herdado do site institucional [Definido, não utilizado] */
+.brilho-vermelho { background: radial-gradient(circle at 9% 78%, rgb(199 54 54 / 18%), transparent 25%); } /* --hw-glow-red */
+
+/* card — Herdado do site institucional [Definido, não utilizado] */
+.card { background: linear-gradient(145deg, rgb(255 255 255 / 6%), rgb(255 255 255 / 1%)); } /* --hw-grad-card */
+
+/* card-hover — Herdado do site institucional [Definido, não utilizado] */
+.card-hover { background: linear-gradient(145deg, rgb(58 140 200 / 18%), rgb(255 255 255 / 3%)); } /* --hw-grad-card-hover */
+
+/* mascara-nicho — Máscara que funde a fotografia do nicho com o fundo do card (mask-image) [Em uso] */
+.mascara-nicho { mask-image: radial-gradient(closest-side, #000 72%, transparent 100%); } /* literal (ecommerce.css) */
+
+/* mascara-palco — Máscara que funde as bordas da fotografia com o palco da página de produto [Em uso] */
+.mascara-palco { mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent), linear-gradient(transparent, #000 6%, #000 94%, transparent); } /* literal (ecommerce.css) */

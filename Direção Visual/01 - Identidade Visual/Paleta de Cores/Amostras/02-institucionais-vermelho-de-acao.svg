@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="420" viewBox="0 0 560 420">
+  <rect width="560" height="420" fill="#ffffff" stroke="#e3e7e8"/>
+  <rect width="560" height="250" fill="#c73636"/>
+  <text x="24" y="232" font-family="DM Mono, monospace" font-size="13" letter-spacing=".8" fill="#ffffff">INSTITUCIONAIS</text>
+  <text x="24" y="290" font-family="Manrope, Arial, sans-serif" font-weight="700" font-size="22" fill="#17252d">Vermelho de ação</text>
+  <text x="24" y="320" font-family="DM Mono, monospace" font-size="13" fill="#17252d"><tspan fill="#52646b">HEX</tspan>  #C73636   <tspan fill="#52646b">RGB</tspan>  199, 54, 54</text>
+  <text x="24" y="344" font-family="DM Mono, monospace" font-size="13" fill="#17252d"><tspan fill="#52646b">CSS</tspan>  --hw-red</text>
+  <text x="24" y="374" font-family="Manrope, Arial, sans-serif" font-size="12" fill="#52646b">Cor primária de ação: comprar</text>
+</svg>

@@ -1,0 +1,232 @@
+[
+  {
+    "chave": "seta",
+    "arquivo": "Ícones/seta.svg",
+    "nome": "Seta de avanço",
+    "uso": "Botões e links primários (hw-btn, hw-link)",
+    "status": "em uso",
+    "tamanho": "20px",
+    "traco": "1.5",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M4 12h16m-6-6 6 6-6 6\" stroke=\"currentColor\" stroke-width=\"1.5\" /></svg>"
+  },
+  {
+    "chave": "setaVoltar",
+    "arquivo": "Ícones/seta-voltar.svg",
+    "nome": "Seta de retorno",
+    "uso": "Links \"Voltar\" (hw-link--back)",
+    "status": "em uso",
+    "tamanho": "20px",
+    "traco": "1.5",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M20 12H4m6-6-6 6 6 6\" stroke=\"currentColor\" stroke-width=\"1.5\" /></svg>"
+  },
+  {
+    "chave": "setaDiagonal",
+    "arquivo": "Ícones/seta-diagonal.svg",
+    "nome": "Seta diagonal",
+    "uso": "Ações que levam a outra página (\"Ver meu carrinho\", \"Ver carrinho\")",
+    "status": "em uso",
+    "tamanho": "20px",
+    "traco": "1.5",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M5 19 19 5M5 5h14v14\" stroke=\"currentColor\" stroke-width=\"1.5\" /></svg>"
+  },
+  {
+    "chave": "mais",
+    "arquivo": "Ícones/mais.svg",
+    "nome": "Mais",
+    "uso": "Botão \"Carregar mais produtos\" (inline no HTML)",
+    "status": "em uso",
+    "tamanho": "16px",
+    "traco": "1.5",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M12 5v14M5 12h14\" stroke=\"currentColor\" stroke-width=\"1.5\" /></svg>"
+  },
+  {
+    "chave": "check",
+    "arquivo": "Ícones/check.svg",
+    "nome": "Confirmação",
+    "uso": "Botão em estado \"Adicionado\"",
+    "status": "em uso",
+    "tamanho": "16px",
+    "traco": "1.5",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"m5 12.5 4.5 4.5L19 7.5\" stroke=\"currentColor\" stroke-width=\"1.5\" /></svg>"
+  },
+  {
+    "chave": "fechar",
+    "arquivo": "Ícones/fechar.svg",
+    "nome": "Fechar",
+    "uso": "Painéis, lightbox e notificações",
+    "status": "em uso",
+    "tamanho": "18px",
+    "traco": "1.5",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M6 6l12 12M18 6 6 18\" stroke=\"currentColor\" stroke-width=\"1.5\" /></svg>"
+  },
+  {
+    "chave": "busca",
+    "arquivo": "Ícones/busca.svg",
+    "nome": "Busca",
+    "uso": "Campo de busca e estado sem resultados",
+    "status": "em uso",
+    "tamanho": "20px",
+    "traco": "1.5",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M10.5 17a6.5 6.5 0 1 0 0-13 6.5 6.5 0 0 0 0 13Zm5-1.5L20 20\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\"/></svg>"
+  },
+  {
+    "chave": "filtros",
+    "arquivo": "Ícones/filtros.svg",
+    "nome": "Filtros",
+    "uso": "Botão \"Filtros\" da barra (inline no HTML)",
+    "status": "em uso",
+    "tamanho": "18px",
+    "traco": "1.5",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M4 7h10m4 0h2M4 17h2m4 0h10M14 4.5v5M6 14.5v5\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\"/></svg>"
+  },
+  {
+    "chave": "grade",
+    "arquivo": "Ícones/grade.svg",
+    "nome": "Grade",
+    "uso": "Alternador de vista e botão \"Todos os Produtos\"",
+    "status": "em uso",
+    "tamanho": "18px",
+    "traco": "1.5",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M4.5 4.5h6v6h-6zM13.5 4.5h6v6h-6zM4.5 13.5h6v6h-6zM13.5 13.5h6v6h-6z\" stroke=\"currentColor\" stroke-width=\"1.5\" /></svg>"
+  },
+  {
+    "chave": "lista",
+    "arquivo": "Ícones/lista.svg",
+    "nome": "Lista",
+    "uso": "Alternador de vista (inline no HTML)",
+    "status": "em uso",
+    "tamanho": "18px",
+    "traco": "1.5",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M4 6h16M4 12h16M4 18h16\" stroke=\"currentColor\" stroke-width=\"1.5\" /></svg>"
+  },
+  {
+    "chave": "zoom",
+    "arquivo": "Ícones/zoom.svg",
+    "nome": "Ampliar",
+    "uso": "Indicador \"Ampliar\" da galeria",
+    "status": "em uso",
+    "tamanho": "16px",
+    "traco": "1.5",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M10.5 17a6.5 6.5 0 1 0 0-13 6.5 6.5 0 0 0 0 13Zm5-1.5L20 20M10.5 8v5M8 10.5h5\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\"/></svg>"
+  },
+  {
+    "chave": "lixeira",
+    "arquivo": "Ícones/lixeira.svg",
+    "nome": "Remover",
+    "uso": "Remoção de item no mini carrinho e no carrinho",
+    "status": "em uso",
+    "tamanho": "16px",
+    "traco": "1.5",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M5 7h14M10 7V4.5h4V7M7 7l.8 12.5h8.4L17 7M10 10.5v6M14 10.5v6\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>"
+  },
+  {
+    "chave": "cotacao",
+    "arquivo": "Ícones/cotacao.svg",
+    "nome": "Carrinho",
+    "uso": "Header, barra do marketplace, botão do card, página de produto",
+    "status": "em uso",
+    "tamanho": "22px",
+    "traco": "1.5",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"22\" height=\"22\" viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M3 4.5h2.6l2.1 10.2h9.9L19.5 8H6.6M9 19.2a.9.9 0 1 0 0-1.8.9.9 0 0 0 0 1.8Zm8 0a.9.9 0 1 0 0-1.8.9.9 0 0 0 0 1.8Z\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>"
+  },
+  {
+    "chave": "documento",
+    "arquivo": "Ícones/documento.svg",
+    "nome": "Documento",
+    "uso": "Estado de carrinho vazio",
+    "status": "em uso",
+    "tamanho": "26px",
+    "traco": "1.5",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"26\" height=\"26\" viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M7 3.5h7l4 4v13H7zM14 3.5v4h4M10 12h5M10 16h5\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>"
+  },
+  {
+    "chave": "energia",
+    "arquivo": "Ícones/energia.svg",
+    "nome": "Energia",
+    "uso": "Definido em HW.icones; sem uso na versão final",
+    "status": "sem uso",
+    "tamanho": "26px",
+    "traco": "1.5",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"26\" height=\"26\" viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M13 3 6 13.5h5L10 21l8-11h-5.5L13 3Z\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/></svg>"
+  },
+  {
+    "chave": "suprimentos",
+    "arquivo": "Ícones/suprimentos.svg",
+    "nome": "Suprimentos",
+    "uso": "Definido em HW.icones; sem uso na versão final",
+    "status": "sem uso",
+    "tamanho": "26px",
+    "traco": "1.5",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"26\" height=\"26\" viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M12 3 4 7v10l8 4 8-4V7l-8-4Zm0 9L4 7m8 5 8-5m-8 5v9\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/></svg>"
+  },
+  {
+    "chave": "instrumentacao",
+    "arquivo": "Ícones/instrumentacao.svg",
+    "nome": "Instrumentação",
+    "uso": "Definido em HW.icones; sem uso na versão final",
+    "status": "sem uso",
+    "tamanho": "26px",
+    "traco": "1.5",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"26\" height=\"26\" viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M10 14V5a2 2 0 0 1 4 0v9a4 4 0 1 1-4 0ZM12 9v8M18 6h3M18 10h2\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>"
+  },
+  {
+    "chave": "social-facebook",
+    "arquivo": "SVG/social-facebook.svg",
+    "nome": "Facebook",
+    "uso": "Footer (demonstrativo)",
+    "status": "em uso",
+    "tamanho": "24px",
+    "traco": "1.6",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path fill=\"currentColor\" stroke=\"none\" d=\"M13.7 20v-7h2.35l.35-2.75H13.7V8.5c0-.8.22-1.34 1.37-1.34h1.47V4.7c-.25-.03-1.12-.1-2.2-.1-2.18 0-3.67 1.33-3.67 3.77v1.88H8.2V13h2.47v7h3.03Z\"></path></svg>"
+  },
+  {
+    "chave": "social-linkedin",
+    "arquivo": "SVG/social-linkedin.svg",
+    "nome": "LinkedIn",
+    "uso": "Footer (demonstrativo)",
+    "status": "em uso",
+    "tamanho": "24px",
+    "traco": "1.6",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path fill=\"currentColor\" stroke=\"none\" d=\"M5.05 8.55H8V20H5.05V8.55Zm1.48-4.7a1.72 1.72 0 1 1 0 3.44 1.72 1.72 0 0 1 0-3.44ZM9.87 8.55h2.83v1.56h.04c.4-.75 1.36-1.94 2.8-1.94 3 0 3.56 1.97 3.56 4.54V20h-2.95v-6.46c0-1.54-.03-3.53-2.15-3.53-2.15 0-2.48 1.68-2.48 3.42V20H8.57V8.55h1.3Z\"></path></svg>"
+  },
+  {
+    "chave": "social-instagram",
+    "arquivo": "SVG/social-instagram.svg",
+    "nome": "Instagram",
+    "uso": "Footer (demonstrativo)",
+    "status": "em uso",
+    "tamanho": "24px",
+    "traco": "1.6",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"4.55\" y=\"4.55\" width=\"14.9\" height=\"14.9\" rx=\"4.25\"></rect><circle cx=\"12\" cy=\"12\" r=\"3.35\"></circle><circle cx=\"16.72\" cy=\"7.33\" r=\"1\" fill=\"currentColor\" stroke=\"none\"></circle></svg>"
+  },
+  {
+    "chave": "social-email",
+    "arquivo": "SVG/social-email.svg",
+    "nome": "E-mail",
+    "uso": "Footer (demonstrativo)",
+    "status": "em uso",
+    "tamanho": "24px",
+    "traco": "1.6",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"4.5\" y=\"6.25\" width=\"15\" height=\"11.5\" rx=\"1.5\"></rect><path d=\"m5.3 7.2 6.7 5.35 6.7-5.35\"></path></svg>"
+  },
+  {
+    "chave": "whatsapp",
+    "arquivo": "SVG/whatsapp.svg",
+    "nome": "WhatsApp",
+    "uso": "Botão flutuante (demonstrativo)",
+    "status": "em uso",
+    "tamanho": "36px",
+    "traco": "1.35",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"36\" height=\"36\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.35\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"10.8\" r=\"7.15\" fill=\"none\" stroke-width=\"1.7\"></circle><path d=\"m6.8 16-1.5 3.1 3.35-1.08\" fill=\"none\" stroke-width=\"1.7\" stroke-linejoin=\"round\"></path><path d=\"M8.7 7.8c.22-.25.48-.29.72-.12l1.35.95c.28.2.33.58.12.86l-.58.76c-.12.16-.12.38.01.53.56.68 1.26 1.37 2.07 1.91.17.12.39.11.54-.02l.66-.57c.27-.23.66-.2.89.07l1 1.22c.18.23.15.56-.08.75l-.48.39c-.5.41-1.2.57-1.81.36-1.17-.41-2.47-1.25-3.66-2.45-1.2-1.19-2.04-2.49-2.45-3.66-.21-.61-.05-1.31.36-1.81l.39-.48Z\" fill=\"currentColor\" stroke=\"none\"></path></svg>"
+  },
+  {
+    "chave": "seta-do-seletor",
+    "arquivo": "SVG/seta-do-seletor.svg",
+    "nome": "Seta do seletor",
+    "uso": "Campos select (data URI no CSS, cor #b6c2c7)",
+    "status": "em uso",
+    "tamanho": "",
+    "traco": "preenchido",
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none'><path d='m1 1 5 5 5-5' stroke='#b6c2c7' stroke-width='1.5'/></svg>"
+  }
+]
